@@ -1,0 +1,6 @@
+scan:
+  concurrency: 5
+  timeout: 30
+
+report:
+  output: README.md
