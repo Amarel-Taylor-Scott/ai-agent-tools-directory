@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-agent-tools-directory"
+version = "0.1.0"
+description = "A catalog of AI agent tools, frameworks, and platform APIs — with scanning, benchmarking, discovery, and reporting."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Taylor Amarel" }]
+keywords = ["ai", "agents", "tools", "frameworks", "api", "directory", "llm"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "httpx>=0.27.0",
+    "rich>=13.7.0",
+    "python-dotenv>=1.0.0",
+    "pyyaml>=6.0.0",
+]
+
+[project.urls]
+Repository = "https://github.com/Amarel-Taylor-Scott/ai-agent-tools-directory"
+
+[project.scripts]
+ai-agent-tools = "main:main"
+
+[tool.setuptools]
+py-modules = ["__version__", "config", "providers", "report_generator", "scanner", "main"]
