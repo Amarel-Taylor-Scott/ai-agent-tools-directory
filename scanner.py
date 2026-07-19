@@ -1,5 +1,5 @@
 """
-AI Agent Tools — Async Scanner
+AI Agent Tools - Async Scanner
 Tests API endpoints, local services, and installed packages.
 """
 
@@ -57,7 +57,7 @@ class AgentToolScanner:
         if self._client:
             await self._client.aclose()
 
-    # -- public API ---------------------------------------------------------
+    # Public API
 
     async def scan_all(self, providers: list[Provider] | None = None) -> list[ScanResult]:
         providers = providers or PROVIDERS
@@ -67,7 +67,7 @@ class AgentToolScanner:
     async def scan_provider(self, provider: Provider) -> ScanResult:
         return await self._guarded_scan(provider)
 
-    # -- internal -----------------------------------------------------------
+    # Internal
 
     async def _guarded_scan(self, p: Provider) -> ScanResult:
         async with self._semaphore:
@@ -108,7 +108,7 @@ class AgentToolScanner:
         # Generic REST endpoint
         return await self._test_rest(p)
 
-    # -- strategy: package import -------------------------------------------
+    # Strategy: package import
 
     @staticmethod
     def _check_package(p: Provider) -> ScanResult:
@@ -123,7 +123,7 @@ class AgentToolScanner:
             return ScanResult(p.name, "not_installed",
                               error_detail=f"pip install: {p.install_command or p.package_name}")
 
-    # -- strategy: local service --------------------------------------------
+    # Strategy: local service
 
     async def _check_local(self, p: Provider) -> ScanResult:
         url = p.endpoint.rstrip("/") + (p.test_endpoint or "")
@@ -135,14 +135,14 @@ class AgentToolScanner:
         return ScanResult(p.name, "reachable", latency_ms=round(ms, 1),
                           error_detail=f"HTTP {resp.status_code}")
 
-    # -- strategy: OpenAI-compatible ----------------------------------------
+    # Strategy: OpenAI-compatible
 
     async def _test_openai_compatible(self, p: Provider) -> ScanResult:
         import os
         url = p.endpoint.rstrip("/") + "/chat/completions"
         headers = self._auth_headers(p, os.environ.get(p.env_key, ""))
         body = {
-            "model": p.test_model or p.models[0] if p.models else "gpt-4o-mini",
+            "model": p.test_model or (p.models[0] if p.models else "gpt-4o-mini"),
             "messages": [{"role": "user", "content": "Say 'ok'"}],
             "max_tokens": 5,
         }
@@ -153,7 +153,7 @@ class AgentToolScanner:
             return ScanResult(p.name, "working", latency_ms=round(ms, 1))
         return self._classify_error(p, resp, ms)
 
-    # -- strategy: generic REST ---------------------------------------------
+    # Strategy: generic REST
 
     async def _test_rest(self, p: Provider) -> ScanResult:
         import os
@@ -178,7 +178,7 @@ class AgentToolScanner:
             return ScanResult(p.name, "reachable", latency_ms=round(ms, 1))
         return self._classify_error(p, resp, ms)
 
-    # -- helpers ------------------------------------------------------------
+    # Helpers
 
     @staticmethod
     def _auth_headers(p: Provider, key: str) -> dict:
@@ -203,7 +203,7 @@ class AgentToolScanner:
             body = resp.text.lower()
             status = "needs_credits" if "credit" in body or "quota" in body else "auth_failed"
             return ScanResult(p.name, status, latency_ms=round(ms, 1),
-                              error_detail=f"403 Forbidden")
+                              error_detail="403 Forbidden")
         if code == 429:
             return ScanResult(p.name, "rate_limited", latency_ms=round(ms, 1),
                               error_detail="429 Too Many Requests")

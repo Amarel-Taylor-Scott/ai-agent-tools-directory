@@ -1,5 +1,5 @@
 """
-AI Agent Tools & Frameworks — Provider Registry
+AI Agent Tools & Frameworks - Provider Registry
 Each Provider entry captures metadata, auth, install info, and runtime status.
 """
 
@@ -1037,6 +1037,23 @@ PROVIDERS: list[Provider] = [
         github_url="https://github.com/livekit/livekit",
         signup_url="https://livekit.io",
         notes="Also needs LIVEKIT_API_SECRET",
+    ),
+    Provider(
+        name="Xquik",
+        tier=Tier.payg, category=Category.tool_platform,
+        endpoint="https://xquik.com/api/v1",
+        env_key="X_TWITTER_SCRAPER_API_KEY", auth_style="x-api-key",
+        free_limits="Subscription or pay-as-you-go",
+        features=["tool_calling", "webhooks", "monitoring", "social_data"],
+        languages=[
+            "python", "javascript", "go", "java",
+            "csharp", "ruby", "php", "kotlin",
+        ],
+        install_command="pip install x_twitter_scraper",
+        package_name="x_twitter_scraper",
+        supports_mcp=True,
+        github_url="https://github.com/Xquik-dev/x-twitter-scraper-python",
+        signup_url="https://xquik.com",
     ),
     Provider(
         name="Scale AI",

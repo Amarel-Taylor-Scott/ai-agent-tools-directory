@@ -1,7 +1,7 @@
-# 🤖 AI Agent Tools & Frameworks — API Directory
+# 🤖 AI Agent Tools & Frameworks - API Directory
 
 ![Version](https://img.shields.io/badge/version-0.1.0-blue)
-![Providers](https://img.shields.io/badge/providers-82-green)
+![Providers](https://img.shields.io/badge/providers-83-green)
 ![Free](https://img.shields.io/badge/free_tools-46-brightgreen)
 ![Categories](https://img.shields.io/badge/categories-18-purple)
 
@@ -32,7 +32,7 @@
 
 ## Why This Exists
 
-Building AI agents requires stitching together **dozens of tools** — LLM providers, vector databases,
+Building AI agents requires stitching together **dozens of tools** - LLM providers, vector databases,
 search APIs, browser automation, memory layers, and more. This directory:
 
 - **Catalogues 80+ tools** across 19 categories with accurate free-tier info
@@ -163,17 +163,18 @@ print(response.choices[0].message)
 | 69 | [Lambda](https://lambdalabs.com) | Compute Platforms | Pay-per-Use | Pay-per-use (GPU) |
 | 70 | [Vapi](https://vapi.ai) | Voice Agents | Pay-per-Use | Pay-per-minute |
 | 71 | [LiveKit](https://livekit.io) | Voice Agents | Pay-per-Use | Pay-per-use |
-| 72 | [Scale AI](https://scale.com) | Agent-as-a-Service | Pay-per-Use | Pay-per-use |
-| 73 | [OpenRouter](https://openrouter.ai) | AI Gateways & Routers | Routers / Aggregators | Free models available |
-| 74 | [Portkey](https://portkey.ai) | AI Gateways & Routers | Routers / Aggregators | 10k requests/mo free |
-| 75 | [Ollama](https://ollama.com) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
-| 76 | [vLLM](https://docs.vllm.ai) | LLM Providers | Local / Self-Hosted | Unlimited (local, needs GPU) |
-| 77 | [LocalAI](https://localai.io) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
-| 78 | [LM Studio](https://lmstudio.ai) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
-| 79 | [Jan](https://jan.ai) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
-| 80 | [GPT4All](https://gpt4all.io) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
-| 81 | [SearXNG](https://docs.searxng.org) | Search APIs | Local / Self-Hosted | Unlimited (self-hosted) |
-| 82 | [text-generation-webui](https://github.com/oobabooga/text-generation-webui) | LLM Providers | Local / Self-Hosted | Unlimited (local, needs GPU) |
+| 72 | [Xquik](https://xquik.com) | Tool Platforms | Pay-per-Use | Subscription or pay-as-you-go |
+| 73 | [Scale AI](https://scale.com) | Agent-as-a-Service | Pay-per-Use | Pay-per-use |
+| 74 | [OpenRouter](https://openrouter.ai) | AI Gateways & Routers | Routers / Aggregators | Free models available |
+| 75 | [Portkey](https://portkey.ai) | AI Gateways & Routers | Routers / Aggregators | 10k requests/mo free |
+| 76 | [Ollama](https://ollama.com) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
+| 77 | [vLLM](https://docs.vllm.ai) | LLM Providers | Local / Self-Hosted | Unlimited (local, needs GPU) |
+| 78 | [LocalAI](https://localai.io) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
+| 79 | [LM Studio](https://lmstudio.ai) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
+| 80 | [Jan](https://jan.ai) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
+| 81 | [GPT4All](https://gpt4all.io) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
+| 82 | [SearXNG](https://docs.searxng.org) | Search APIs | Local / Self-Hosted | Unlimited (self-hosted) |
+| 83 | [text-generation-webui](https://github.com/oobabooga/text-generation-webui) | LLM Providers | Local / Self-Hosted | Unlimited (local, needs GPU) |
 
 ## Truly Free / Open Source
 
@@ -270,6 +271,7 @@ print(response.choices[0].message)
 | [Lambda](https://lambdalabs.com) | Compute Platforms | `https://cloud.lambdalabs.com/api/v1` | Pay-per-use (GPU) | - | compute |
 | [Vapi](https://vapi.ai) | Voice Agents | `https://api.vapi.ai` | Pay-per-minute | - | voice, agents, tool_calling, streaming |
 | [LiveKit](https://livekit.io) | Voice Agents | - | Pay-per-use | `pip install livekit` | voice, agents, streaming |
+| [Xquik](https://xquik.com) | Tool Platforms | `https://xquik.com/api/v1` | Subscription or pay-as-you-go | `pip install x_twitter_scraper` | tool_calling, webhooks, monitoring, social_data |
 | [Scale AI](https://scale.com) | Agent-as-a-Service | `https://api.scale.com/v1` | Pay-per-use | - | evaluation, agents |
 
 ## Routers / Aggregators
@@ -299,7 +301,7 @@ print(response.choices[0].message)
 | Agent Frameworks | 8 | LangChain, LlamaIndex, CrewAI +5 more |
 | Multi-Agent Systems | 3 | AutoGen, MetaGPT, CAMEL |
 | Orchestration | 3 | LangGraph, Prefect, Temporal |
-| Tool Platforms | 2 | Composio, Toolhouse |
+| Tool Platforms | 3 | Composio, Toolhouse, Xquik |
 | Model Context Protocol | 1 | MCP SDK |
 | Code Sandboxes | 1 | E2B |
 | Browser Automation | 4 | Playwright, Selenium, Browser Use +1 more |
@@ -376,7 +378,7 @@ python main.py scan
 python main.py check-deps
 ```
 
-Most **Tier 1 (OSS)** tools need no API keys — just `pip install` them.
+Most **Tier 1 (OSS)** tools need no API keys - just `pip install` them.
 For cloud APIs, sign up at each provider and add keys to `.env`.
 
 ## CLI Reference
@@ -407,10 +409,12 @@ For cloud APIs, sign up at each provider and add keys to `.env`.
 
 ## License
 
-MIT License — see [LICENSE](LICENSE) for details.
+MIT License - see [LICENSE](LICENSE) for details.
 
 ---
 
-**82 providers** across **18 categories** — Last generated: 2026-03-08 14:41 UTC
+**83 providers** across **18 categories** - Last generated: 2026-07-19 14:22 UTC
+
+Xquik is an independent third-party service. Not affiliated with X Corp. "Twitter" and "X" are trademarks of X Corp.
 
 Built with ❤️ by [Taylor Amarel](https://github.com/TaylorAmarelTech)
