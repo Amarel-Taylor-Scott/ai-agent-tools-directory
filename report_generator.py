@@ -1,5 +1,5 @@
 """
-AI Agent Tools — README Generator
+AI Agent Tools - README Generator
 Produces a Markdown report from the provider registry (+ optional scan results).
 """
 
@@ -70,7 +70,7 @@ def _header():
     total = len(PROVIDERS)
     free = len([p for p in PROVIDERS if p.tier in (Tier.free, Tier.generous_free)])
     cats = len(set(p.category for p in PROVIDERS))
-    return f"""# \U0001F916 AI Agent Tools & Frameworks — API Directory
+    return f"""# \U0001F916 AI Agent Tools & Frameworks - API Directory
 
 ![Version](https://img.shields.io/badge/version-{__version__}-blue)
 ![Providers](https://img.shields.io/badge/providers-{total}-green)
@@ -103,7 +103,7 @@ def _toc():
 def _why():
     return """## Why This Exists
 
-Building AI agents requires stitching together **dozens of tools** — LLM providers, vector databases,
+Building AI agents requires stitching together **dozens of tools** - LLM providers, vector databases,
 search APIs, browser automation, memory layers, and more. This directory:
 
 - **Catalogues 80+ tools** across 19 categories with accurate free-tier info
@@ -309,7 +309,7 @@ python main.py scan
 python main.py check-deps
 ```
 
-Most **Tier 1 (OSS)** tools need no API keys — just `pip install` them.
+Most **Tier 1 (OSS)** tools need no API keys - just `pip install` them.
 For cloud APIs, sign up at each provider and add keys to `.env`."""
 
 
@@ -350,13 +350,15 @@ def _sister_projects():
 def _license():
     return """## License
 
-MIT License — see [LICENSE](LICENSE) for details."""
+MIT License - see [LICENSE](LICENSE) for details."""
 
 
 def _credits():
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     return f"""---
 
-**{len(PROVIDERS)} providers** across **{len(set(p.category for p in PROVIDERS))} categories** — Last generated: {now}
+**{len(PROVIDERS)} providers** across **{len(set(p.category for p in PROVIDERS))} categories** - Last generated: {now}
+
+Xquik is an independent third-party service. Not affiliated with X Corp. "Twitter" and "X" are trademarks of X Corp.
 
 Built with \u2764\ufe0f by [Taylor Amarel](https://github.com/TaylorAmarelTech)"""
