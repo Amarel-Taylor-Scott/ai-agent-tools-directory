@@ -14,6 +14,7 @@ from typing import Optional
 
 class Tier(Enum):
     free = "free"
+    source_available = "source_available"
     generous_free = "generous_free"
     free_credits = "free_credits"
     freemium = "freemium"
@@ -25,6 +26,7 @@ class Tier(Enum):
     def label(self):
         return {
             "free": "Truly Free / Open Source",
+            "source_available": "Source-Available / Provider Costs Vary",
             "generous_free": "Generous Free Tier",
             "free_credits": "Free Credits on Signup",
             "freemium": "Freemium",
@@ -43,6 +45,7 @@ class Category(Enum):
     mcp = "mcp"
     code_sandbox = "code_sandbox"
     browser_automation = "browser_automation"
+    application_testing = "application_testing"
     search_api = "search_api"
     web_scraping = "web_scraping"
     memory = "memory"
@@ -66,6 +69,7 @@ class Category(Enum):
             "mcp": "Model Context Protocol",
             "code_sandbox": "Code Sandboxes",
             "browser_automation": "Browser Automation",
+            "application_testing": "Application Testing",
             "search_api": "Search APIs",
             "web_scraping": "Web Scraping",
             "memory": "Memory & State",
@@ -509,6 +513,22 @@ PROVIDERS: list[Provider] = [
         install_command="npx flowise start",
         github_url="https://github.com/FlowiseAI/Flowise",
         signup_url="https://flowiseai.com",
+    ),
+
+    # ── Source-available tools ────────────────────────────────────────────
+
+    Provider(
+        name="Agent QA",
+        tier=Tier.source_available, category=Category.application_testing,
+        endpoint="", env_key="", auth_style="none",
+        free_limits="FSL-1.1-ALv2; no software fee, provider costs vary",
+        features=["testing", "browser", "mobile", "mcp", "memory"],
+        languages=["typescript", "javascript"],
+        install_command="npx -y agent-qa",
+        supports_mcp=True,
+        github_url="https://github.com/vostride/agent-qa",
+        signup_url="https://github.com/vostride/agent-qa",
+        notes="Runs natural-language web/mobile tests on Node 24+; releases convert to Apache-2.0 after two years.",
     ),
 
     # ── Tier 2: Generous Free Tier ────────────────────────────────────────

@@ -25,7 +25,7 @@ STATUS_EMOJI = {
 }
 
 TIER_ORDER = [
-    Tier.free, Tier.generous_free, Tier.free_credits,
+    Tier.free, Tier.source_available, Tier.generous_free, Tier.free_credits,
     Tier.freemium, Tier.payg, Tier.router, Tier.local,
 ]
 
