@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Added
+- Agent QA in a new Application Testing category, with its source-available FSL-1.1-ALv2 terms and provider-dependent costs represented explicitly
+
 ## [0.1.0] — 2025-03-08
 
 ### Added
