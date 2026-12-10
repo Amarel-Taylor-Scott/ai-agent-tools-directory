@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this curated directory or CLI in your research or workflow, please cite it as below."
+title: "AI Agent Tools Directory"
+type: software
+version: "1.0.0"
+date-released: "2026-12-10"
+license: "MIT"
+repository-code: "https://github.com/Amarel-Taylor-Scott/ai-agent-tools-directory"
+url: "https://github.com/Amarel-Taylor-Scott/ai-agent-tools-directory"
+authors:
+  - family-names: "Amarel"
+    given-names: "Taylor"
+    affiliation: "Teleion Labs Incorporated"
+    email: "taylor@teleionlabs.com"
+abstract: "Curated directory of AI agent tools, frameworks, and APIs with a Python CLI."
+keywords:
+  - ai-agents
+  - developer-tools
+  - catalog
+  - directory
+  - python-cli
