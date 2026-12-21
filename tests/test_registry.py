@@ -80,8 +80,9 @@ class TestAgentToolsRegistry(unittest.TestCase):
 
         for url in (
             "https://github.com/Amarel-Taylor-Scott/org-brain-generator",
-            "https://github.com/Amarel-Taylor-Scott/org-brain-generator/blob/0ecb947b7fcbbffe07b8cc29f0dde354aeead4da/SKILL.md",
+            "https://github.com/Amarel-Taylor-Scott/org-brain-generator/blob/ab2f552e7418e7951898ddfc533d52ee2dcc9599/SKILL.md",
             "https://teleionlabs.com/computer-use",
+            "https://amarel-taylor-scott.github.io/playgrounds/screen-to-org-brain-refinery/",
             "https://amarel-taylor-scott.github.io/playgrounds/computer-use-journey-studio/",
             "https://amarel-taylor-scott.github.io/playgrounds/",
             "https://teleionlabs.com/grader",

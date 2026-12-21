@@ -16,8 +16,9 @@ Explore, filter, scan, check local package dependencies, export (JSON/CSV/YAML/H
 
 ## Related Computer-Use & Org Brain Ecosystem
 
-- `org-brain-generator` (`v0.10.0`): https://github.com/Amarel-Taylor-Scott/org-brain-generator (`44` CLI subcommands, `15` MCP tools, [SKILL.md](https://github.com/Amarel-Taylor-Scott/org-brain-generator/blob/0ecb947b7fcbbffe07b8cc29f0dde354aeead4da/SKILL.md))
+- `org-brain-generator` (`v0.11.0`): https://github.com/Amarel-Taylor-Scott/org-brain-generator (`46` CLI subcommands, `16` MCP tools, [SKILL.md](https://github.com/Amarel-Taylor-Scott/org-brain-generator/blob/ab2f552e7418e7951898ddfc533d52ee2dcc9599/SKILL.md))
 - Teleion Labs Zero-API Computer-Use Onboarding & Pre-Click 70% Co-Pilot (`computer-use-org-brain-onboarding` workflow): https://teleionlabs.com/computer-use
+- Playground #18 (Zero-API Screen-to-Org-Brain Refinery & Pre-Click 70% Co-Pilot): https://amarel-taylor-scott.github.io/playgrounds/screen-to-org-brain-refinery/
 - Playground #17 (Computer-Use Set-of-Mark & JCS Journey Replay Studio): https://amarel-taylor-scott.github.io/playgrounds/computer-use-journey-studio/
 - Free Teleion Labs Vector + Graph MCP Org Brain & 0-100 Analog Grader: https://app.teleionlabs.com/start | https://teleionlabs.com/grader
 
