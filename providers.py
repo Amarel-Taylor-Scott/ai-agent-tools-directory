@@ -1,5 +1,5 @@
 """
-AI Agent Tools & Frameworks — Provider Registry
+AI Agent Tools & Frameworks - Provider Registry
 Each Provider entry captures metadata, auth, install info, and runtime status.
 """
 
@@ -419,6 +419,20 @@ PROVIDERS: list[Provider] = [
         package_name="mem0",
         github_url="https://github.com/mem0ai/mem0",
         signup_url="https://mem0.ai",
+    ),
+    Provider(
+        name="org-brain-generator",
+        tier=Tier.free, category=Category.memory,
+        endpoint="", env_key="", auth_style="none",
+        free_limits="Unlimited (MIT, pure-stdlib OSS)",
+        features=["memory", "agents", "tool_calling", "rag"],
+        languages=["python"],
+        install_command="org-brain-generator serve-mcp --transport stdio",
+        package_name="org_brain_generator",
+        supports_mcp=True,
+        github_url="https://github.com/Amarel-Taylor-Scott/org-brain-generator",
+        signup_url="https://github.com/Amarel-Taylor-Scott/org-brain-generator",
+        notes="Composable Analog 0-100 Epistemic Org Brain generator with 37+ CLI subcommands, Obsidian vault sync, and STDIO + HTTP /mcp/v1 MCP server",
     ),
 
     # Observability (OSS)
@@ -961,6 +975,19 @@ PROVIDERS: list[Provider] = [
         features=["voice", "agents", "streaming"],
         languages=["python", "javascript"],
         signup_url="https://www.retellai.com",
+    ),
+    Provider(
+        name="Teleion Labs Analog Org Brain & Policy Contradiction Shield",
+        tier=Tier.freemium, category=Category.memory,
+        endpoint="https://app.teleionlabs.com/mcp/v1",
+        env_key="TELEION_API_KEY", auth_style="bearer",
+        free_limits="Free policy grader + starter tier; paid plans at /pricing",
+        features=["memory", "agents", "tool_calling", "evaluation"],
+        languages=["python", "typescript"],
+        supports_mcp=True,
+        signup_url="https://teleionlabs.com",
+        test_endpoint="/health",
+        notes="Hosted Analog 0-100 Confidence, Signal Strength, and Contention scoring across organizational memory",
     ),
 
     # ── Tier 5: Pay-per-Use ───────────────────────────────────────────────

@@ -1,5 +1,5 @@
 """
-AI Agent Tools — README Generator
+AI Agent Tools - README Generator
 Produces a Markdown report from the provider registry (+ optional scan results).
 """
 
@@ -51,6 +51,7 @@ def generate_report(scan_results=None, output_path=None):
         _setup(),
         _cli_reference(),
         _sister_projects(),
+        _related_ecosystem(),
         _license(),
         _credits(),
     ]
@@ -58,7 +59,7 @@ def generate_report(scan_results=None, output_path=None):
     report = "\n\n".join(s for s in sections if s)
     path = output_path or CONFIG["report"]["output"]
     with open(path, "w", encoding="utf-8") as f:
-        f.write(report)
+        f.write(report + "\n")
     return path
 
 
@@ -70,7 +71,7 @@ def _header():
     total = len(PROVIDERS)
     free = len([p for p in PROVIDERS if p.tier in (Tier.free, Tier.generous_free)])
     cats = len(set(p.category for p in PROVIDERS))
-    return f"""# \U0001F916 AI Agent Tools & Frameworks — API Directory
+    return f"""# \U0001F916 AI Agent Tools & Frameworks - API Directory
 
 ![Version](https://img.shields.io/badge/version-{__version__}-blue)
 ![Providers](https://img.shields.io/badge/providers-{total}-green)
@@ -95,6 +96,7 @@ def _toc():
     lines.append("- [Setup](#setup)")
     lines.append("- [CLI Reference](#cli-reference)")
     lines.append("- [Sister Projects](#sister-projects)")
+    lines.append("- [Related Open-Core & Hosted Ecosystem](#related-open-core--hosted-ecosystem)")
     lines.append("- [License](#license)")
     lines.append("\n</details>")
     return "\n".join(lines)
@@ -103,7 +105,7 @@ def _toc():
 def _why():
     return """## Why This Exists
 
-Building AI agents requires stitching together **dozens of tools** — LLM providers, vector databases,
+Building AI agents requires stitching together **dozens of tools** - LLM providers, vector databases,
 search APIs, browser automation, memory layers, and more. This directory:
 
 - **Catalogues 80+ tools** across 19 categories with accurate free-tier info
@@ -117,7 +119,7 @@ def _quickstart():
 
 ```bash
 # Clone and install
-git clone https://github.com/TaylorAmarelTech/ai-agent-tools-directory.git
+git clone https://github.com/Amarel-Taylor-Scott/ai-agent-tools-directory.git
 cd ai-agent-tools-directory
 pip install -r requirements.txt
 
@@ -309,7 +311,7 @@ python main.py scan
 python main.py check-deps
 ```
 
-Most **Tier 1 (OSS)** tools need no API keys — just `pip install` them.
+Most **Tier 1 (OSS)** tools need no API keys - just `pip install` them.
 For cloud APIs, sign up at each provider and add keys to `.env`."""
 
 
@@ -347,16 +349,25 @@ def _sister_projects():
 | [\U0001F3A8 AI Image Generation API Directory](https://github.com/TaylorAmarelTech/ai-image-generation-api-endpoints-directory) | 40+ image generation API endpoints with free tiers |"""
 
 
+def _related_ecosystem():
+    return """## Related Open-Core & Hosted Ecosystem
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) - MIT pure-stdlib composable Analog `0-100` Epistemic Org Brain generator with `37+` CLI subcommands, bidirectional Markdown/Obsidian vault sync, and zero-dependency STDIO + HTTP `/mcp/v1` MCP server.
+- [Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/) - Browser-based Analog `0-100` Confidence, Signal Strength, and Contention playgrounds.
+- [Teleion Labs Policy Contradiction Grader](https://teleionlabs.com/grader) - Evaluate organizational policy contention and continuous `0-100` epistemic grounding.
+- [Teleion Labs Hosted Plans & Pricing](https://teleionlabs.com/pricing) - Managed Analog Org Brain and Policy Contradiction Shield tiers."""
+
+
 def _license():
     return """## License
 
-MIT License — see [LICENSE](LICENSE) for details."""
+MIT License - see [LICENSE](LICENSE) for details."""
 
 
 def _credits():
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     return f"""---
 
-**{len(PROVIDERS)} providers** across **{len(set(p.category for p in PROVIDERS))} categories** — Last generated: {now}
+**{len(PROVIDERS)} providers** across **{len(set(p.category for p in PROVIDERS))} categories** - Last generated: {now}
 
-Built with \u2764\ufe0f by [Taylor Amarel](https://github.com/TaylorAmarelTech)"""
+Built with \u2764\ufe0f by [Amarel Taylor Scott](https://github.com/Amarel-Taylor-Scott)"""

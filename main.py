@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-AI Agent Tools & Frameworks — CLI
+AI Agent Tools & Frameworks - CLI
 Usage:  python main.py <command> [options]
 """
 
@@ -328,7 +328,7 @@ th,td{{border:1px solid #ddd;padding:8px;text-align:left}}th{{background:#f4f4f4
 def build_parser():
     p = argparse.ArgumentParser(
         prog="ai-agent-tools",
-        description="AI Agent Tools & Frameworks — API Directory CLI",
+        description="AI Agent Tools & Frameworks - API Directory CLI",
     )
     p.add_argument("-v", "--version", action="store_true", help="Print version")
     sub = p.add_subparsers(dest="command")

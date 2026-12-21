@@ -1,0 +1,24 @@
+# AI Agent Tools & Frameworks - API Directory
+
+> Curated, machine-readable directory, dependency checker, and async endpoint scanner for 80+ AI agent frameworks, multi-agent systems, memory layers, MCP toolkits, vector databases, code sandboxes, browser automation libraries, and LLM APIs across open-source and hosted tiers.
+
+## Core Documentation & Entry Points
+
+- [README.md](README.md): Full provider overview, tier breakdowns, category summaries, status legend, and CLI reference.
+- [SKILL.md](SKILL.md): Agent skill instructions and guardrails for querying, scanning, exporting, and updating the provider catalog.
+- [providers.py](providers.py): Typed `Provider`, `Tier`, and `Category` registry (`PROVIDERS`) plus `get_providers` and `get_provider` helpers.
+- [main.py](main.py): CLI entry point (`list`, `scan`, `check-deps`, `categories`, `export`, `report`, `version`).
+- [scanner.py](scanner.py): Async endpoint and local package scanner (`AgentToolScanner`).
+- [report_generator.py](report_generator.py): Deterministic Markdown report generator for `README.md`.
+
+## Community & Configuration
+
+- [config.yaml](config.yaml): Concurrency, timeout, and report output settings.
+- [CONTRIBUTING.md](CONTRIBUTING.md): Guidelines for adding or updating provider entries.
+
+## Related Open-Core & Hosted Ecosystem
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib composable Analog 0-100 Epistemic Org Brain generator with 37+ CLI subcommands, Obsidian vault sync, and STDIO + HTTP `/mcp/v1` MCP server.
+- [Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/): Browser-based Analog 0-100 Confidence, Signal Strength, and Contention playgrounds.
+- [Teleion Labs Policy Contradiction Grader](https://teleionlabs.com/grader): Evaluate organizational policy contention on continuous 0-100 epistemic scales.
+- [Teleion Labs Hosted Plans & Pricing](https://teleionlabs.com/pricing): Managed Analog Org Brain and Policy Contradiction Shield tiers.
