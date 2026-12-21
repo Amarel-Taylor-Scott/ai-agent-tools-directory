@@ -330,6 +330,19 @@ PROVIDERS: list[Provider] = [
         github_url="https://github.com/browser-use/browser-use",
         signup_url="https://browser-use.com",
     ),
+    Provider(
+        name="Teleion Labs Computer-Use Org Brain Onboarding",
+        tier=Tier.free, category=Category.browser_automation,
+        endpoint="https://app.teleionlabs.com/api/v1/computer-use/screen-ingest",
+        env_key="TELEION_API_KEY", auth_style="bearer",
+        free_limits="Free Zero-API Computer-Use onboarding & pre-click 70% confidence co-pilot",
+        features=["browser", "computer_use", "memory", "agents"],
+        languages=["python", "typescript"],
+        supports_mcp=True,
+        github_url="https://github.com/Amarel-Taylor-Scott/org-brain-generator",
+        signup_url="https://teleionlabs.com/computer-use",
+        notes="Zero-API Computer-Use screen/DOM/table harvester (OS-14 PII scrubbing, read-only fenced leases, fail-closed human handoff, pre-click 70% analog confidence checks, RFC 8785 JCS receipts) paired with the computer-use-org-brain-onboarding SKILL.md workflow and Playground #17",
+    ),
 
     # Web Scraping (OSS)
     Provider(
@@ -432,7 +445,7 @@ PROVIDERS: list[Provider] = [
         supports_mcp=True,
         github_url="https://github.com/Amarel-Taylor-Scott/org-brain-generator",
         signup_url="https://github.com/Amarel-Taylor-Scott/org-brain-generator",
-        notes="Composable Analog 0-100 Epistemic Org Brain generator with 37+ CLI subcommands, Obsidian vault sync, and STDIO + HTTP /mcp/v1 MCP server",
+        notes="Pure-stdlib MIT Analog 0-100 Epistemic Org Brain generator (v0.10.0) with 44 CLI subcommands, 15 JSON-RPC 2.0 STDIO/HTTP /mcp/v1 tools, 70% default usable confidence floor, 384-d hybrid vector + property graph portfolio Org Brain, Zero-API Computer-Use screen harvester & Set-of-Mark journey engine, and Obsidian vault sync",
     ),
 
     # Observability (OSS)
@@ -977,17 +990,17 @@ PROVIDERS: list[Provider] = [
         signup_url="https://www.retellai.com",
     ),
     Provider(
-        name="Teleion Labs Analog Org Brain & Policy Contradiction Shield",
-        tier=Tier.freemium, category=Category.memory,
+        name="Teleion Labs Multi-Silo Analog Org Brain",
+        tier=Tier.free, category=Category.memory,
         endpoint="https://app.teleionlabs.com/mcp/v1",
         env_key="TELEION_API_KEY", auth_style="bearer",
-        free_limits="Free policy grader + starter tier; paid plans at /pricing",
+        free_limits="Free remote OAuth 2.1 Vector + Graph MCP Org Brain & 0-100 Analog Grader",
         features=["memory", "agents", "tool_calling", "evaluation"],
         languages=["python", "typescript"],
         supports_mcp=True,
-        signup_url="https://teleionlabs.com",
+        signup_url="https://app.teleionlabs.com/start",
         test_endpoint="/health",
-        notes="Hosted Analog 0-100 Confidence, Signal Strength, and Contention scoring across organizational memory",
+        notes="Hosted Multi-Silo Analog 0-100 Confidence, Signal Strength, and Contention Org Brain (70% default usable confidence floor) with Vector + Graph DB and Computer-Use onboarding at https://teleionlabs.com/computer-use",
     ),
 
     # ── Tier 5: Pay-per-Use ───────────────────────────────────────────────

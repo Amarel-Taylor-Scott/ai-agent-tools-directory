@@ -12,7 +12,14 @@ Explore, filter, scan, check local package dependencies, export (JSON/CSV/YAML/H
 - Declare all catalog entries as typed `Provider` objects in `providers.py` using valid `Tier` and `Category` enums.
 - Never hardcode or commit API keys; read runtime credentials strictly from environment variables via `env_key` and `.env`.
 - Regenerate `README.md` via `python3 main.py report` whenever `providers.py` or `report_generator.py` changes.
-- Use continuous `0-100` Analog Confidence, Signal Strength, and Contention terminology when describing epistemic memory and policy analysis platforms.
+- Use continuous `0-100` Analog Confidence, Signal Strength, and Contention terminology (`70%` default usable confidence floor) when describing epistemic memory, Computer-Use onboarding (`computer-use-org-brain-onboarding`), and Org Brain platforms.
+
+## Related Computer-Use & Org Brain Ecosystem
+
+- `org-brain-generator` (`v0.10.0`): https://github.com/Amarel-Taylor-Scott/org-brain-generator (`44` CLI subcommands, `15` MCP tools, [SKILL.md](https://github.com/Amarel-Taylor-Scott/org-brain-generator/blob/0ecb947b7fcbbffe07b8cc29f0dde354aeead4da/SKILL.md))
+- Teleion Labs Zero-API Computer-Use Onboarding & Pre-Click 70% Co-Pilot (`computer-use-org-brain-onboarding` workflow): https://teleionlabs.com/computer-use
+- Playground #17 (Computer-Use Set-of-Mark & JCS Journey Replay Studio): https://amarel-taylor-scott.github.io/playgrounds/computer-use-journey-studio/
+- Free Teleion Labs Vector + Graph MCP Org Brain & 0-100 Analog Grader: https://app.teleionlabs.com/start | https://teleionlabs.com/grader
 
 ## CLI Workflow
 

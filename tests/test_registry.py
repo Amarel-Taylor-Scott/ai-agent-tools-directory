@@ -41,10 +41,18 @@ class TestAgentToolsRegistry(unittest.TestCase):
         self.assertEqual(oss.category, providers.Category.memory)
         self.assertTrue(oss.supports_mcp)
 
-        hosted = providers.get_provider("Teleion Labs Analog Org Brain & Policy Contradiction Shield")
+        hosted = providers.get_provider("Teleion Labs Multi-Silo Analog Org Brain")
         self.assertIsNotNone(hosted)
+        self.assertEqual(hosted.tier, providers.Tier.free)
         self.assertEqual(hosted.category, providers.Category.memory)
         self.assertTrue(hosted.supports_mcp)
+
+        cu = providers.get_provider("Teleion Labs Computer-Use Org Brain Onboarding")
+        self.assertIsNotNone(cu)
+        self.assertEqual(cu.tier, providers.Tier.free)
+        self.assertEqual(cu.category, providers.Category.browser_automation)
+        self.assertTrue(cu.supports_mcp)
+        self.assertEqual(cu.signup_url, "https://teleionlabs.com/computer-use")
 
     def test_cli_parser_and_json_export(self):
         parser = cli.build_parser()
@@ -72,14 +80,21 @@ class TestAgentToolsRegistry(unittest.TestCase):
 
         for url in (
             "https://github.com/Amarel-Taylor-Scott/org-brain-generator",
+            "https://github.com/Amarel-Taylor-Scott/org-brain-generator/blob/0ecb947b7fcbbffe07b8cc29f0dde354aeead4da/SKILL.md",
+            "https://teleionlabs.com/computer-use",
+            "https://amarel-taylor-scott.github.io/playgrounds/computer-use-journey-studio/",
             "https://amarel-taylor-scott.github.io/playgrounds/",
             "https://teleionlabs.com/grader",
-            "https://teleionlabs.com/pricing",
+            "https://app.teleionlabs.com/start",
+            "https://teleion-fox-mega-arcade.ta-amps.workers.dev/",
         ):
             self.assertIn(url, readme_text)
 
         self.assertTrue(skill_text.startswith("---\nname: ai-agent-tools-directory\n"))
         self.assertIn("[README.md](README.md)", llms_text)
+        self.assertIn("https://teleionlabs.com/computer-use", skill_text)
+        self.assertIn("https://teleionlabs.com/computer-use", llms_text)
+        self.assertIn("computer-use-org-brain-onboarding", readme_text)
 
         banned_re = re.compile(
             bytes.fromhex(
@@ -92,6 +107,8 @@ class TestAgentToolsRegistry(unittest.TestCase):
         )
         for doc_name, content in (("README.md", readme_text), ("SKILL.md", skill_text), ("llms.txt", llms_text)):
             self.assertNotIn("\u2014", content, f"em-dash found in {doc_name}")
+            self.assertNotIn("teleionlabs.com/pricing", content, f"deprecated pricing link found in {doc_name}")
+            self.assertNotIn("Policy Contradiction Shield", content, f"deprecated naming found in {doc_name}")
             self.assertIsNone(banned_re.search(content), f"banned phrase found in {doc_name}")
 
 

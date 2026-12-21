@@ -1,8 +1,8 @@
 # 🤖 AI Agent Tools & Frameworks - API Directory
 
 ![Version](https://img.shields.io/badge/version-0.1.0-blue)
-![Providers](https://img.shields.io/badge/providers-84-green)
-![Free](https://img.shields.io/badge/free_tools-47-brightgreen)
+![Providers](https://img.shields.io/badge/providers-85-green)
+![Free](https://img.shields.io/badge/free_tools-49-brightgreen)
 ![Categories](https://img.shields.io/badge/categories-18-purple)
 
 > **The most comprehensive directory of AI agent tools, frameworks, and APIs.**
@@ -110,110 +110,113 @@ print(response.choices[0].message)
 | 15 | [Playwright](https://playwright.dev) | Browser Automation | Truly Free / Open Source | Unlimited (OSS) |
 | 16 | [Selenium](https://www.selenium.dev) | Browser Automation | Truly Free / Open Source | Unlimited (OSS) |
 | 17 | [Browser Use](https://browser-use.com) | Browser Automation | Truly Free / Open Source | Unlimited (OSS) |
-| 18 | [Crawl4AI](https://crawl4ai.com) | Web Scraping | Truly Free / Open Source | Unlimited (OSS) |
-| 19 | [ChromaDB](https://www.trychroma.com) | Vector Databases | Truly Free / Open Source | Unlimited (OSS) |
-| 20 | [FAISS](https://faiss.ai) | Vector Databases | Truly Free / Open Source | Unlimited (OSS) |
-| 21 | [Milvus](https://milvus.io) | Vector Databases | Truly Free / Open Source | Unlimited (OSS) |
-| 22 | [Qdrant](https://qdrant.tech) | Vector Databases | Truly Free / Open Source | Unlimited (OSS) |
-| 23 | [pgvector](https://github.com/pgvector/pgvector) | Vector Databases | Truly Free / Open Source | Unlimited (OSS, needs Postgres) |
-| 24 | [Mem0](https://mem0.ai) | Memory & State | Truly Free / Open Source | Unlimited (OSS) |
-| 25 | [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) | Memory & State | Truly Free / Open Source | Unlimited (MIT, pure-stdlib OSS) |
-| 26 | [Langfuse](https://langfuse.com) | Observability & Tracing | Truly Free / Open Source | Unlimited (self-hosted) |
-| 27 | [Arize Phoenix](https://phoenix.arize.com) | Observability & Tracing | Truly Free / Open Source | Unlimited (OSS) |
-| 28 | [LiteLLM](https://litellm.ai) | AI Gateways & Routers | Truly Free / Open Source | Unlimited (OSS) |
-| 29 | [MCP SDK](https://modelcontextprotocol.io) | Model Context Protocol | Truly Free / Open Source | Unlimited (OSS) |
-| 30 | [n8n](https://n8n.io) | Workflow Automation | Truly Free / Open Source | Unlimited (self-hosted) |
-| 31 | [Dify](https://dify.ai) | Workflow Automation | Truly Free / Open Source | Unlimited (self-hosted) |
-| 32 | [Flowise](https://flowiseai.com) | Workflow Automation | Truly Free / Open Source | Unlimited (self-hosted) |
-| 33 | [LangSmith](https://smith.langchain.com) | Observability & Tracing | Generous Free Tier | 5k traces/mo |
-| 34 | [Tavily](https://tavily.com) | Search APIs | Generous Free Tier | 1,000 searches/mo |
-| 35 | [Serper](https://serper.dev) | Search APIs | Generous Free Tier | 2,500 searches free |
-| 36 | [Brave Search API](https://brave.com/search/api) | Search APIs | Generous Free Tier | 2,000 queries/mo |
-| 37 | [Exa](https://exa.ai) | Search APIs | Generous Free Tier | 1,000 searches/mo |
-| 38 | [Browserbase](https://www.browserbase.com) | Browser Automation | Generous Free Tier | Free tier available |
-| 39 | [Pinecone](https://www.pinecone.io) | Vector Databases | Generous Free Tier | Free starter plan (1 index) |
-| 40 | [Weaviate Cloud](https://weaviate.io) | Vector Databases | Generous Free Tier | Free sandbox cluster |
-| 41 | [Composio](https://composio.dev) | Tool Platforms | Generous Free Tier | Free tier (100+ tool integrations) |
-| 42 | [Toolhouse](https://toolhouse.ai) | Tool Platforms | Generous Free Tier | Free tier available |
-| 43 | [E2B](https://e2b.dev) | Code Sandboxes | Generous Free Tier | 100 sandbox hrs/mo |
-| 44 | [Helicone](https://helicone.ai) | Observability & Tracing | Generous Free Tier | 100k requests/mo |
-| 45 | [Jina Reader](https://jina.ai/reader) | Web Scraping | Generous Free Tier | Free (rate-limited) |
-| 46 | [AgentOps](https://agentops.ai) | Agent-as-a-Service | Generous Free Tier | Free tier (1k events/day) |
-| 47 | [Zep Cloud](https://www.getzep.com) | Memory & State | Generous Free Tier | Free tier available |
-| 48 | [OpenAI](https://platform.openai.com) | LLM Providers | Free Credits on Signup | $5-$18 free credits |
-| 49 | [Anthropic](https://console.anthropic.com) | LLM Providers | Free Credits on Signup | $5 free credits |
-| 50 | [Google Gemini](https://aistudio.google.com) | LLM Providers | Free Credits on Signup | Free tier (15 RPM) |
-| 51 | [Groq](https://console.groq.com) | LLM Providers | Free Credits on Signup | Free tier (30 RPM) |
-| 52 | [Together AI](https://api.together.xyz) | LLM Providers | Free Credits on Signup | $5 free credits |
-| 53 | [Fireworks AI](https://fireworks.ai) | LLM Providers | Free Credits on Signup | $1 free credits |
-| 54 | [Cohere](https://dashboard.cohere.com) | LLM Providers | Free Credits on Signup | Trial API keys (rate-limited) |
-| 55 | [Mistral](https://console.mistral.ai) | LLM Providers | Free Credits on Signup | Free tier available |
-| 56 | [DeepSeek](https://platform.deepseek.com) | LLM Providers | Free Credits on Signup | Free credits on signup |
-| 57 | [Cerebras](https://cloud.cerebras.ai) | LLM Providers | Free Credits on Signup | Free tier (30 RPM) |
-| 58 | [Firecrawl](https://firecrawl.dev) | Web Scraping | Free Credits on Signup | 500 pages free |
-| 59 | [SerpAPI](https://serpapi.com) | Search APIs | Free Credits on Signup | 100 searches/mo |
-| 60 | [Dify Cloud](https://cloud.dify.ai) | Workflow Automation | Freemium | 200 msg credits on signup |
-| 61 | [n8n Cloud](https://n8n.io/cloud) | Workflow Automation | Freemium | Free starter plan |
-| 62 | [Zapier AI Actions](https://zapier.com) | Workflow Automation | Freemium | Free tier (limited actions) |
-| 63 | [Relevance AI](https://relevanceai.com) | Agent-as-a-Service | Freemium | Free tier (100 credits/day) |
-| 64 | [Apify](https://apify.com) | Web Scraping | Freemium | $5 free credits/mo |
-| 65 | [ElevenLabs](https://elevenlabs.io) | Voice Agents | Freemium | 10k chars/mo free |
-| 66 | [Retell AI](https://www.retellai.com) | Voice Agents | Freemium | $10 free credits |
-| 67 | [Teleion Labs Analog Org Brain & Policy Contradiction Shield](https://teleionlabs.com) | Memory & State | Freemium | Free policy grader + starter tier; paid plans at /pricing |
-| 68 | [Modal](https://modal.com) | Compute Platforms | Pay-per-Use | $30 free/mo compute |
-| 69 | [Replicate](https://replicate.com) | Compute Platforms | Pay-per-Use | Pay-per-use |
-| 70 | [RunPod](https://www.runpod.io) | Compute Platforms | Pay-per-Use | Pay-per-use (GPU) |
-| 71 | [Lambda](https://lambdalabs.com) | Compute Platforms | Pay-per-Use | Pay-per-use (GPU) |
-| 72 | [Vapi](https://vapi.ai) | Voice Agents | Pay-per-Use | Pay-per-minute |
-| 73 | [LiveKit](https://livekit.io) | Voice Agents | Pay-per-Use | Pay-per-use |
-| 74 | [Scale AI](https://scale.com) | Agent-as-a-Service | Pay-per-Use | Pay-per-use |
-| 75 | [OpenRouter](https://openrouter.ai) | AI Gateways & Routers | Routers / Aggregators | Free models available |
-| 76 | [Portkey](https://portkey.ai) | AI Gateways & Routers | Routers / Aggregators | 10k requests/mo free |
-| 77 | [Ollama](https://ollama.com) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
-| 78 | [vLLM](https://docs.vllm.ai) | LLM Providers | Local / Self-Hosted | Unlimited (local, needs GPU) |
-| 79 | [LocalAI](https://localai.io) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
-| 80 | [LM Studio](https://lmstudio.ai) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
-| 81 | [Jan](https://jan.ai) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
-| 82 | [GPT4All](https://gpt4all.io) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
-| 83 | [SearXNG](https://docs.searxng.org) | Search APIs | Local / Self-Hosted | Unlimited (self-hosted) |
-| 84 | [text-generation-webui](https://github.com/oobabooga/text-generation-webui) | LLM Providers | Local / Self-Hosted | Unlimited (local, needs GPU) |
+| 18 | [Teleion Labs Computer-Use Org Brain Onboarding](https://teleionlabs.com/computer-use) | Browser Automation | Truly Free / Open Source | Free Zero-API Computer-Use onboarding & pre-click 70% confidence co-pilot |
+| 19 | [Crawl4AI](https://crawl4ai.com) | Web Scraping | Truly Free / Open Source | Unlimited (OSS) |
+| 20 | [ChromaDB](https://www.trychroma.com) | Vector Databases | Truly Free / Open Source | Unlimited (OSS) |
+| 21 | [FAISS](https://faiss.ai) | Vector Databases | Truly Free / Open Source | Unlimited (OSS) |
+| 22 | [Milvus](https://milvus.io) | Vector Databases | Truly Free / Open Source | Unlimited (OSS) |
+| 23 | [Qdrant](https://qdrant.tech) | Vector Databases | Truly Free / Open Source | Unlimited (OSS) |
+| 24 | [pgvector](https://github.com/pgvector/pgvector) | Vector Databases | Truly Free / Open Source | Unlimited (OSS, needs Postgres) |
+| 25 | [Mem0](https://mem0.ai) | Memory & State | Truly Free / Open Source | Unlimited (OSS) |
+| 26 | [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) | Memory & State | Truly Free / Open Source | Unlimited (MIT, pure-stdlib OSS) |
+| 27 | [Langfuse](https://langfuse.com) | Observability & Tracing | Truly Free / Open Source | Unlimited (self-hosted) |
+| 28 | [Arize Phoenix](https://phoenix.arize.com) | Observability & Tracing | Truly Free / Open Source | Unlimited (OSS) |
+| 29 | [LiteLLM](https://litellm.ai) | AI Gateways & Routers | Truly Free / Open Source | Unlimited (OSS) |
+| 30 | [MCP SDK](https://modelcontextprotocol.io) | Model Context Protocol | Truly Free / Open Source | Unlimited (OSS) |
+| 31 | [n8n](https://n8n.io) | Workflow Automation | Truly Free / Open Source | Unlimited (self-hosted) |
+| 32 | [Dify](https://dify.ai) | Workflow Automation | Truly Free / Open Source | Unlimited (self-hosted) |
+| 33 | [Flowise](https://flowiseai.com) | Workflow Automation | Truly Free / Open Source | Unlimited (self-hosted) |
+| 34 | [LangSmith](https://smith.langchain.com) | Observability & Tracing | Generous Free Tier | 5k traces/mo |
+| 35 | [Tavily](https://tavily.com) | Search APIs | Generous Free Tier | 1,000 searches/mo |
+| 36 | [Serper](https://serper.dev) | Search APIs | Generous Free Tier | 2,500 searches free |
+| 37 | [Brave Search API](https://brave.com/search/api) | Search APIs | Generous Free Tier | 2,000 queries/mo |
+| 38 | [Exa](https://exa.ai) | Search APIs | Generous Free Tier | 1,000 searches/mo |
+| 39 | [Browserbase](https://www.browserbase.com) | Browser Automation | Generous Free Tier | Free tier available |
+| 40 | [Pinecone](https://www.pinecone.io) | Vector Databases | Generous Free Tier | Free starter plan (1 index) |
+| 41 | [Weaviate Cloud](https://weaviate.io) | Vector Databases | Generous Free Tier | Free sandbox cluster |
+| 42 | [Composio](https://composio.dev) | Tool Platforms | Generous Free Tier | Free tier (100+ tool integrations) |
+| 43 | [Toolhouse](https://toolhouse.ai) | Tool Platforms | Generous Free Tier | Free tier available |
+| 44 | [E2B](https://e2b.dev) | Code Sandboxes | Generous Free Tier | 100 sandbox hrs/mo |
+| 45 | [Helicone](https://helicone.ai) | Observability & Tracing | Generous Free Tier | 100k requests/mo |
+| 46 | [Jina Reader](https://jina.ai/reader) | Web Scraping | Generous Free Tier | Free (rate-limited) |
+| 47 | [AgentOps](https://agentops.ai) | Agent-as-a-Service | Generous Free Tier | Free tier (1k events/day) |
+| 48 | [Zep Cloud](https://www.getzep.com) | Memory & State | Generous Free Tier | Free tier available |
+| 49 | [OpenAI](https://platform.openai.com) | LLM Providers | Free Credits on Signup | $5-$18 free credits |
+| 50 | [Anthropic](https://console.anthropic.com) | LLM Providers | Free Credits on Signup | $5 free credits |
+| 51 | [Google Gemini](https://aistudio.google.com) | LLM Providers | Free Credits on Signup | Free tier (15 RPM) |
+| 52 | [Groq](https://console.groq.com) | LLM Providers | Free Credits on Signup | Free tier (30 RPM) |
+| 53 | [Together AI](https://api.together.xyz) | LLM Providers | Free Credits on Signup | $5 free credits |
+| 54 | [Fireworks AI](https://fireworks.ai) | LLM Providers | Free Credits on Signup | $1 free credits |
+| 55 | [Cohere](https://dashboard.cohere.com) | LLM Providers | Free Credits on Signup | Trial API keys (rate-limited) |
+| 56 | [Mistral](https://console.mistral.ai) | LLM Providers | Free Credits on Signup | Free tier available |
+| 57 | [DeepSeek](https://platform.deepseek.com) | LLM Providers | Free Credits on Signup | Free credits on signup |
+| 58 | [Cerebras](https://cloud.cerebras.ai) | LLM Providers | Free Credits on Signup | Free tier (30 RPM) |
+| 59 | [Firecrawl](https://firecrawl.dev) | Web Scraping | Free Credits on Signup | 500 pages free |
+| 60 | [SerpAPI](https://serpapi.com) | Search APIs | Free Credits on Signup | 100 searches/mo |
+| 61 | [Dify Cloud](https://cloud.dify.ai) | Workflow Automation | Freemium | 200 msg credits on signup |
+| 62 | [n8n Cloud](https://n8n.io/cloud) | Workflow Automation | Freemium | Free starter plan |
+| 63 | [Zapier AI Actions](https://zapier.com) | Workflow Automation | Freemium | Free tier (limited actions) |
+| 64 | [Relevance AI](https://relevanceai.com) | Agent-as-a-Service | Freemium | Free tier (100 credits/day) |
+| 65 | [Apify](https://apify.com) | Web Scraping | Freemium | $5 free credits/mo |
+| 66 | [ElevenLabs](https://elevenlabs.io) | Voice Agents | Freemium | 10k chars/mo free |
+| 67 | [Retell AI](https://www.retellai.com) | Voice Agents | Freemium | $10 free credits |
+| 68 | [Teleion Labs Multi-Silo Analog Org Brain](https://app.teleionlabs.com/start) | Memory & State | Truly Free / Open Source | Free remote OAuth 2.1 Vector + Graph MCP Org Brain & 0-100 Analog Grader |
+| 69 | [Modal](https://modal.com) | Compute Platforms | Pay-per-Use | $30 free/mo compute |
+| 70 | [Replicate](https://replicate.com) | Compute Platforms | Pay-per-Use | Pay-per-use |
+| 71 | [RunPod](https://www.runpod.io) | Compute Platforms | Pay-per-Use | Pay-per-use (GPU) |
+| 72 | [Lambda](https://lambdalabs.com) | Compute Platforms | Pay-per-Use | Pay-per-use (GPU) |
+| 73 | [Vapi](https://vapi.ai) | Voice Agents | Pay-per-Use | Pay-per-minute |
+| 74 | [LiveKit](https://livekit.io) | Voice Agents | Pay-per-Use | Pay-per-use |
+| 75 | [Scale AI](https://scale.com) | Agent-as-a-Service | Pay-per-Use | Pay-per-use |
+| 76 | [OpenRouter](https://openrouter.ai) | AI Gateways & Routers | Routers / Aggregators | Free models available |
+| 77 | [Portkey](https://portkey.ai) | AI Gateways & Routers | Routers / Aggregators | 10k requests/mo free |
+| 78 | [Ollama](https://ollama.com) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
+| 79 | [vLLM](https://docs.vllm.ai) | LLM Providers | Local / Self-Hosted | Unlimited (local, needs GPU) |
+| 80 | [LocalAI](https://localai.io) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
+| 81 | [LM Studio](https://lmstudio.ai) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
+| 82 | [Jan](https://jan.ai) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
+| 83 | [GPT4All](https://gpt4all.io) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
+| 84 | [SearXNG](https://docs.searxng.org) | Search APIs | Local / Self-Hosted | Unlimited (self-hosted) |
+| 85 | [text-generation-webui](https://github.com/oobabooga/text-generation-webui) | LLM Providers | Local / Self-Hosted | Unlimited (local, needs GPU) |
 
 ## Truly Free / Open Source
 
-| Provider | Category | Free Limits | Install | Features |
-| --- | --- | --- | --- | --- |
-| [LangChain](https://python.langchain.com) | Agent Frameworks | Unlimited (OSS) | `pip install langchain` | agents, tool_calling, rag, memory |
-| [LlamaIndex](https://www.llamaindex.ai) | Agent Frameworks | Unlimited (OSS) | `pip install llama-index` | agents, rag, tool_calling, streaming |
-| [CrewAI](https://www.crewai.com) | Agent Frameworks | Unlimited (OSS) | `pip install crewai` | agents, multi_agent, tool_calling, rag |
-| [Haystack](https://haystack.deepset.ai) | Agent Frameworks | Unlimited (OSS) | `pip install haystack-ai` | agents, rag, tool_calling, streaming |
-| [Semantic Kernel](https://learn.microsoft.com/semantic-kernel) | Agent Frameworks | Unlimited (OSS) | `pip install semantic-kernel` | agents, tool_calling, memory, streaming |
-| [Phidata](https://docs.phidata.com) | Agent Frameworks | Unlimited (OSS) | `pip install phidata` | agents, tool_calling, rag, memory |
-| [Smolagents](https://huggingface.co/docs/smolagents) | Agent Frameworks | Unlimited (OSS) | `pip install smolagents` | agents, tool_calling, code_exec |
-| [PydanticAI](https://ai.pydantic.dev) | Agent Frameworks | Unlimited (OSS) | `pip install pydantic-ai` | agents, tool_calling, streaming, type_safe |
-| [AutoGen](https://microsoft.github.io/autogen) | Multi-Agent Systems | Unlimited (OSS) | `pip install autogen-agentchat` | multi_agent, tool_calling, code_exec, streaming |
-| [MetaGPT](https://docs.deepwisdom.ai) | Multi-Agent Systems | Unlimited (OSS) | `pip install metagpt` | multi_agent, code_exec, agents |
-| [CAMEL](https://www.camel-ai.org) | Multi-Agent Systems | Unlimited (OSS) | `pip install camel-ai` | multi_agent, tool_calling, rag |
-| [LangGraph](https://langchain-ai.github.io/langgraph) | Orchestration | Unlimited (OSS) | `pip install langgraph` | orchestration, agents, streaming, tool_calling |
-| [Prefect](https://www.prefect.io) | Orchestration | Unlimited (OSS) | `pip install prefect` | orchestration, scheduling, monitoring |
-| [Temporal](https://temporal.io) | Orchestration | Unlimited (OSS) | `pip install temporalio` | orchestration, scheduling, streaming |
-| [Playwright](https://playwright.dev) | Browser Automation | Unlimited (OSS) | `pip install playwright` | browser, scraping, testing |
-| [Selenium](https://www.selenium.dev) | Browser Automation | Unlimited (OSS) | `pip install selenium` | browser, scraping, testing |
-| [Browser Use](https://browser-use.com) | Browser Automation | Unlimited (OSS) | `pip install browser-use` | browser, agents, vision |
-| [Crawl4AI](https://crawl4ai.com) | Web Scraping | Unlimited (OSS) | `pip install crawl4ai` | scraping, markdown |
-| [ChromaDB](https://www.trychroma.com) | Vector Databases | Unlimited (OSS) | `pip install chromadb` | vector_store, embedding |
-| [FAISS](https://faiss.ai) | Vector Databases | Unlimited (OSS) | `pip install faiss-cpu` | vector_store |
-| [Milvus](https://milvus.io) | Vector Databases | Unlimited (OSS) | `pip install pymilvus` | vector_store, embedding, streaming |
-| [Qdrant](https://qdrant.tech) | Vector Databases | Unlimited (OSS) | `pip install qdrant-client` | vector_store, embedding |
-| [pgvector](https://github.com/pgvector/pgvector) | Vector Databases | Unlimited (OSS, needs Postgres) | `pip install pgvector` | vector_store |
-| [Mem0](https://mem0.ai) | Memory & State | Unlimited (OSS) | `pip install mem0ai` | memory, agents |
-| [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) | Memory & State | Unlimited (MIT, pure-stdlib OSS) | `org-brain-generator serve-mcp --transport stdio` | memory, agents, tool_calling, rag |
-| [Langfuse](https://langfuse.com) | Observability & Tracing | Unlimited (self-hosted) | `pip install langfuse` | observability, tracing, evaluation |
-| [Arize Phoenix](https://phoenix.arize.com) | Observability & Tracing | Unlimited (OSS) | `pip install arize-phoenix` | observability, tracing, evaluation |
-| [LiteLLM](https://litellm.ai) | AI Gateways & Routers | Unlimited (OSS) | `pip install litellm` | streaming, tool_calling, embedding |
-| [MCP SDK](https://modelcontextprotocol.io) | Model Context Protocol | Unlimited (OSS) | `pip install mcp` | tool_calling, agents |
-| [n8n](https://n8n.io) | Workflow Automation | Unlimited (self-hosted) | `npx n8n` | orchestration, agents, tool_calling |
-| [Dify](https://dify.ai) | Workflow Automation | Unlimited (self-hosted) | - | agents, rag, orchestration, tool_calling |
-| [Flowise](https://flowiseai.com) | Workflow Automation | Unlimited (self-hosted) | `npx flowise start` | agents, rag, orchestration |
+| Provider | Category | Endpoint | Free Limits | Install | Features |
+| --- | --- | --- | --- | --- | --- |
+| [LangChain](https://python.langchain.com) | Agent Frameworks | - | Unlimited (OSS) | `pip install langchain` | agents, tool_calling, rag, memory |
+| [LlamaIndex](https://www.llamaindex.ai) | Agent Frameworks | - | Unlimited (OSS) | `pip install llama-index` | agents, rag, tool_calling, streaming |
+| [CrewAI](https://www.crewai.com) | Agent Frameworks | - | Unlimited (OSS) | `pip install crewai` | agents, multi_agent, tool_calling, rag |
+| [Haystack](https://haystack.deepset.ai) | Agent Frameworks | - | Unlimited (OSS) | `pip install haystack-ai` | agents, rag, tool_calling, streaming |
+| [Semantic Kernel](https://learn.microsoft.com/semantic-kernel) | Agent Frameworks | - | Unlimited (OSS) | `pip install semantic-kernel` | agents, tool_calling, memory, streaming |
+| [Phidata](https://docs.phidata.com) | Agent Frameworks | - | Unlimited (OSS) | `pip install phidata` | agents, tool_calling, rag, memory |
+| [Smolagents](https://huggingface.co/docs/smolagents) | Agent Frameworks | - | Unlimited (OSS) | `pip install smolagents` | agents, tool_calling, code_exec |
+| [PydanticAI](https://ai.pydantic.dev) | Agent Frameworks | - | Unlimited (OSS) | `pip install pydantic-ai` | agents, tool_calling, streaming, type_safe |
+| [AutoGen](https://microsoft.github.io/autogen) | Multi-Agent Systems | - | Unlimited (OSS) | `pip install autogen-agentchat` | multi_agent, tool_calling, code_exec, streaming |
+| [MetaGPT](https://docs.deepwisdom.ai) | Multi-Agent Systems | - | Unlimited (OSS) | `pip install metagpt` | multi_agent, code_exec, agents |
+| [CAMEL](https://www.camel-ai.org) | Multi-Agent Systems | - | Unlimited (OSS) | `pip install camel-ai` | multi_agent, tool_calling, rag |
+| [LangGraph](https://langchain-ai.github.io/langgraph) | Orchestration | - | Unlimited (OSS) | `pip install langgraph` | orchestration, agents, streaming, tool_calling |
+| [Prefect](https://www.prefect.io) | Orchestration | - | Unlimited (OSS) | `pip install prefect` | orchestration, scheduling, monitoring |
+| [Temporal](https://temporal.io) | Orchestration | - | Unlimited (OSS) | `pip install temporalio` | orchestration, scheduling, streaming |
+| [Playwright](https://playwright.dev) | Browser Automation | - | Unlimited (OSS) | `pip install playwright` | browser, scraping, testing |
+| [Selenium](https://www.selenium.dev) | Browser Automation | - | Unlimited (OSS) | `pip install selenium` | browser, scraping, testing |
+| [Browser Use](https://browser-use.com) | Browser Automation | - | Unlimited (OSS) | `pip install browser-use` | browser, agents, vision |
+| [Teleion Labs Computer-Use Org Brain Onboarding](https://teleionlabs.com/computer-use) | Browser Automation | `https://app.teleionlabs.com/api/v1/computer-use/screen-ingest` | Free Zero-API Computer-Use onboarding & pre-click 70% confidence co-pilot | - | browser, computer_use, memory, agents |
+| [Crawl4AI](https://crawl4ai.com) | Web Scraping | - | Unlimited (OSS) | `pip install crawl4ai` | scraping, markdown |
+| [ChromaDB](https://www.trychroma.com) | Vector Databases | - | Unlimited (OSS) | `pip install chromadb` | vector_store, embedding |
+| [FAISS](https://faiss.ai) | Vector Databases | - | Unlimited (OSS) | `pip install faiss-cpu` | vector_store |
+| [Milvus](https://milvus.io) | Vector Databases | - | Unlimited (OSS) | `pip install pymilvus` | vector_store, embedding, streaming |
+| [Qdrant](https://qdrant.tech) | Vector Databases | - | Unlimited (OSS) | `pip install qdrant-client` | vector_store, embedding |
+| [pgvector](https://github.com/pgvector/pgvector) | Vector Databases | - | Unlimited (OSS, needs Postgres) | `pip install pgvector` | vector_store |
+| [Mem0](https://mem0.ai) | Memory & State | - | Unlimited (OSS) | `pip install mem0ai` | memory, agents |
+| [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) | Memory & State | - | Unlimited (MIT, pure-stdlib OSS) | `org-brain-generator serve-mcp --transport stdio` | memory, agents, tool_calling, rag |
+| [Langfuse](https://langfuse.com) | Observability & Tracing | - | Unlimited (self-hosted) | `pip install langfuse` | observability, tracing, evaluation |
+| [Arize Phoenix](https://phoenix.arize.com) | Observability & Tracing | - | Unlimited (OSS) | `pip install arize-phoenix` | observability, tracing, evaluation |
+| [LiteLLM](https://litellm.ai) | AI Gateways & Routers | - | Unlimited (OSS) | `pip install litellm` | streaming, tool_calling, embedding |
+| [MCP SDK](https://modelcontextprotocol.io) | Model Context Protocol | - | Unlimited (OSS) | `pip install mcp` | tool_calling, agents |
+| [n8n](https://n8n.io) | Workflow Automation | - | Unlimited (self-hosted) | `npx n8n` | orchestration, agents, tool_calling |
+| [Dify](https://dify.ai) | Workflow Automation | - | Unlimited (self-hosted) | - | agents, rag, orchestration, tool_calling |
+| [Flowise](https://flowiseai.com) | Workflow Automation | - | Unlimited (self-hosted) | `npx flowise start` | agents, rag, orchestration |
+| [Teleion Labs Multi-Silo Analog Org Brain](https://app.teleionlabs.com/start) | Memory & State | `https://app.teleionlabs.com/mcp/v1` | Free remote OAuth 2.1 Vector + Graph MCP Org Brain & 0-100 Analog Grader | - | memory, agents, tool_calling, evaluation |
 
 ## Generous Free Tier
 
@@ -263,7 +266,6 @@ print(response.choices[0].message)
 | [Apify](https://apify.com) | Web Scraping | `https://api.apify.com/v2` | $5 free credits/mo | `pip install apify-client` | scraping, browser |
 | [ElevenLabs](https://elevenlabs.io) | Voice Agents | `https://api.elevenlabs.io/v1` | 10k chars/mo free | `pip install elevenlabs` | voice, streaming |
 | [Retell AI](https://www.retellai.com) | Voice Agents | `https://api.retellai.com` | $10 free credits | - | voice, agents, streaming |
-| [Teleion Labs Analog Org Brain & Policy Contradiction Shield](https://teleionlabs.com) | Memory & State | `https://app.teleionlabs.com/mcp/v1` | Free policy grader + starter tier; paid plans at /pricing | - | memory, agents, tool_calling, evaluation |
 
 ## Pay-per-Use
 
@@ -307,7 +309,7 @@ print(response.choices[0].message)
 | Tool Platforms | 2 | Composio, Toolhouse |
 | Model Context Protocol | 1 | MCP SDK |
 | Code Sandboxes | 1 | E2B |
-| Browser Automation | 4 | Playwright, Selenium, Browser Use +1 more |
+| Browser Automation | 5 | Playwright, Selenium, Browser Use +2 more |
 | Search APIs | 6 | Tavily, Serper, Brave Search API +3 more |
 | Web Scraping | 4 | Crawl4AI, Jina Reader, Firecrawl +1 more |
 | Memory & State | 4 | Mem0, org-brain-generator, Zep Cloud +1 more |
@@ -412,10 +414,11 @@ For cloud APIs, sign up at each provider and add keys to `.env`.
 
 ## Related Open-Core & Hosted Ecosystem
 
-- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) - MIT pure-stdlib composable Analog `0-100` Epistemic Org Brain generator with `37+` CLI subcommands, bidirectional Markdown/Obsidian vault sync, and zero-dependency STDIO + HTTP `/mcp/v1` MCP server.
-- [Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/) - Browser-based Analog `0-100` Confidence, Signal Strength, and Contention playgrounds.
-- [Teleion Labs Policy Contradiction Grader](https://teleionlabs.com/grader) - Evaluate organizational policy contention and continuous `0-100` epistemic grounding.
-- [Teleion Labs Hosted Plans & Pricing](https://teleionlabs.com/pricing) - Managed Analog Org Brain and Policy Contradiction Shield tiers.
+- [org-brain-generator (v0.10.0)](https://github.com/Amarel-Taylor-Scott/org-brain-generator) - MIT pure-stdlib composable Analog `0-100` Epistemic Org Brain generator with `44` CLI subcommands, `15` JSON-RPC 2.0 STDIO + HTTP `/mcp/v1` MCP tools, `70%` default usable confidence floor, Zero-API Computer-Use screen harvesting & Set-of-Mark journey engine, bidirectional Obsidian/Markdown vault sync, and [SKILL.md](https://github.com/Amarel-Taylor-Scott/org-brain-generator/blob/0ecb947b7fcbbffe07b8cc29f0dde354aeead4da/SKILL.md).
+- [Teleion Labs Computer-Use Onboarding & Pre-Click 70% Co-Pilot](https://teleionlabs.com/computer-use) - Free Zero-API legacy app, DOM, and file harvester with read-only fenced leases, `OS-14` local PII scrubbing, fail-closed `human_handoff_required` gates, RFC 8785 JCS pre-click receipts, and the `computer-use-org-brain-onboarding` agent skill workflow.
+- [Playground #17: Computer-Use Set-of-Mark & JCS Journey Replay Studio](https://amarel-taylor-scott.github.io/playgrounds/computer-use-journey-studio/) - Interactive 12-stage browser replay studio with clickable `[1]` to `[8]` Set-of-Mark overlays, 5-axis `0-100` confidence calibration (`70%` default usable floor), and JCS-chained replay tapes (part of [20 Zero-Signup Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/)).
+- [Teleion Labs Free Org Brain & 0-100 Analog Grader](https://teleionlabs.com/grader) - Free hosted Vector + Graph MCP Org Brain ([app.teleionlabs.com/start](https://app.teleionlabs.com/start)) and continuous `0-100` analog confidence & contention grader.
+- [Teleion Game Studios & Fox Warp Party 3D Showcase](https://teleion-fox-mega-arcade.ta-amps.workers.dev/) - `175` playable browser 3D, WebGL2, and arcade titles across `10` studios.
 
 ## License
 
@@ -423,6 +426,6 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ---
 
-**84 providers** across **18 categories** - Last generated: 2026-12-21 04:10 UTC
+**85 providers** across **18 categories** - Last generated: 2026-12-21 09:57 UTC
 
 Built with ❤️ by [Amarel Taylor Scott](https://github.com/Amarel-Taylor-Scott)
