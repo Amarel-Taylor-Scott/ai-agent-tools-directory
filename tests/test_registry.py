@@ -41,15 +41,15 @@ class TestAgentToolsRegistry(unittest.TestCase):
         self.assertEqual(oss.category, providers.Category.memory)
         self.assertTrue(oss.supports_mcp)
 
-        hosted = providers.get_provider("Teleion Labs Multi-Silo Analog Org Brain")
+        hosted = providers.get_provider("Teleion Org Brain")
         self.assertIsNotNone(hosted)
-        self.assertEqual(hosted.tier, providers.Tier.free)
+        self.assertEqual(hosted.tier, providers.Tier.payg, "it costs $49 a month")
         self.assertEqual(hosted.category, providers.Category.memory)
         self.assertTrue(hosted.supports_mcp)
 
-        cu = providers.get_provider("Teleion Labs Computer-Use Org Brain Onboarding")
+        cu = providers.get_provider("Teleion Org Brain, computer use")
         self.assertIsNotNone(cu)
-        self.assertEqual(cu.tier, providers.Tier.free)
+        self.assertEqual(cu.tier, providers.Tier.payg)
         self.assertEqual(cu.category, providers.Category.browser_automation)
         self.assertTrue(cu.supports_mcp)
         self.assertEqual(cu.signup_url, "https://teleionlabs.com/computer-use")
@@ -72,7 +72,7 @@ class TestAgentToolsRegistry(unittest.TestCase):
             generated = Path(tmp) / "README.md"
             report_generator.generate_report(output_path=str(generated))
             gen_text = generated.read_text(encoding="utf-8")
-            self.assertIn("## Related Open-Core & Hosted Ecosystem", gen_text)
+            self.assertIn("## Related tools and the Teleion Org Brain", gen_text)
 
         readme_text = (ROOT / "README.md").read_text(encoding="utf-8")
         skill_text = (ROOT / "SKILL.md").read_text(encoding="utf-8")
@@ -80,22 +80,18 @@ class TestAgentToolsRegistry(unittest.TestCase):
 
         for url in (
             "https://github.com/Amarel-Taylor-Scott/org-brain-generator",
-            "https://github.com/Amarel-Taylor-Scott/org-brain-generator/blob/ab2f552e7418e7951898ddfc533d52ee2dcc9599/SKILL.md",
             "https://teleionlabs.com/computer-use",
-            "https://amarel-taylor-scott.github.io/playgrounds/screen-to-org-brain-refinery/",
-            "https://amarel-taylor-scott.github.io/playgrounds/computer-use-journey-studio/",
             "https://amarel-taylor-scott.github.io/playgrounds/",
             "https://teleionlabs.com/grader",
-            "https://app.teleionlabs.com/start",
+            "https://teleionlabs.com/brain",
             "https://teleion-fox-mega-arcade.ta-amps.workers.dev/",
         ):
             self.assertIn(url, readme_text)
 
         self.assertTrue(skill_text.startswith("---\nname: ai-agent-tools-directory\n"))
         self.assertIn("[README.md](README.md)", llms_text)
-        self.assertIn("https://teleionlabs.com/computer-use", skill_text)
-        self.assertIn("https://teleionlabs.com/computer-use", llms_text)
-        self.assertIn("computer-use-org-brain-onboarding", readme_text)
+        self.assertIn("https://teleionlabs.com/brain", skill_text)
+        self.assertIn("https://teleionlabs.com/brain", llms_text)
 
         banned_re = re.compile(
             bytes.fromhex(

@@ -350,12 +350,12 @@ def _sister_projects():
 
 
 def _related_ecosystem():
-    return """## Related Open-Core & Hosted Ecosystem
+    return """## Related tools and the Teleion Org Brain
 
-- [org-brain-generator (v0.11.0)](https://github.com/Amarel-Taylor-Scott/org-brain-generator) - MIT pure-stdlib composable Analog `0-100` Epistemic Org Brain generator with `46` CLI subcommands, `16` JSON-RPC 2.0 STDIO + HTTP `/mcp/v1` MCP tools, `70%` default usable confidence floor, Pre-Action `70%` Analog Co-Pilot Gate, Zero-API Computer-Use screen harvesting & Set-of-Mark journey engine, bidirectional Obsidian/Markdown vault sync, and [SKILL.md](https://github.com/Amarel-Taylor-Scott/org-brain-generator/blob/ab2f552e7418e7951898ddfc533d52ee2dcc9599/SKILL.md).
-- [Teleion Labs Computer-Use Onboarding & Pre-Click 70% Co-Pilot](https://teleionlabs.com/computer-use) - Free Zero-API legacy app, DOM, and file harvester with read-only fenced leases, `OS-14` local PII scrubbing, fail-closed `human_handoff_required` gates, RFC 8785 JCS pre-click receipts, and the `computer-use-org-brain-onboarding` agent skill workflow.
-- [Playground #18: Zero-API Screen-to-Org-Brain Refinery & Pre-Click 70% Co-Pilot](https://amarel-taylor-scott.github.io/playgrounds/screen-to-org-brain-refinery/) and [Playground #17: Computer-Use Set-of-Mark & JCS Journey Replay Studio](https://amarel-taylor-scott.github.io/playgrounds/computer-use-journey-studio/) - Browser-native, zero-upload Computer-Use verification studios inside [21 Zero-Signup Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/).
-- [Teleion Labs Free Org Brain & 0-100 Analog Grader](https://teleionlabs.com/grader) - Free hosted Vector + Graph MCP Org Brain ([app.teleionlabs.com/start](https://app.teleionlabs.com/start)) and continuous `0-100` analog confidence & contention grader.
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) - Builds an Org Brain workspace on your own machine. Open source, MIT License.
+- [Teleion Org Brain](https://teleionlabs.com/brain) - A combined graph and vector database that supercharges your bots and agents. $49 a month, customer support, 30-day refund, no questions asked.
+- [Contradiction check](https://teleionlabs.com/grader) - Reads a text and shows where it says two different things.
+- [Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/) - Small tools that run in your browser and upload nothing.
 - [Teleion Game Studios & Fox Warp Party 3D Showcase](https://teleion-fox-mega-arcade.ta-amps.workers.dev/) - `175` playable browser 3D, WebGL2, and arcade titles across `10` studios."""
 
 

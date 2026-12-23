@@ -2,7 +2,7 @@
 
 ![Version](https://img.shields.io/badge/version-0.1.0-blue)
 ![Providers](https://img.shields.io/badge/providers-92-green)
-![Free](https://img.shields.io/badge/free_tools-56-brightgreen)
+![Free](https://img.shields.io/badge/free_tools-54-brightgreen)
 ![Categories](https://img.shields.io/badge/categories-18-purple)
 
 > **The most comprehensive directory of AI agent tools, frameworks, and APIs.**
@@ -110,7 +110,7 @@ print(response.choices[0].message)
 | 15 | [Playwright](https://playwright.dev) | Browser Automation | Truly Free / Open Source | Unlimited (OSS) |
 | 16 | [Selenium](https://www.selenium.dev) | Browser Automation | Truly Free / Open Source | Unlimited (OSS) |
 | 17 | [Browser Use](https://browser-use.com) | Browser Automation | Truly Free / Open Source | Unlimited (OSS) |
-| 18 | [Teleion Labs Computer-Use Org Brain Onboarding](https://teleionlabs.com/computer-use) | Browser Automation | Truly Free / Open Source | Free Zero-API Computer-Use onboarding & pre-click 70% confidence co-pilot |
+| 18 | [Teleion Org Brain, computer use](https://teleionlabs.com/computer-use) | Browser Automation | Pay-per-Use | Part of a Teleion Org Brain, $49/mo flat |
 | 19 | UI-TARS Desktop | Browser Automation | Truly Free / Open Source | Unlimited (Apache-2.0 OSS) |
 | 20 | Cua | Browser Automation | Truly Free / Open Source | Unlimited (MIT OSS) |
 | 21 | OmniParser | Browser Automation | Truly Free / Open Source | Unlimited (CC-BY-4.0) |
@@ -167,7 +167,7 @@ print(response.choices[0].message)
 | 72 | [Apify](https://apify.com) | Web Scraping | Freemium | $5 free credits/mo |
 | 73 | [ElevenLabs](https://elevenlabs.io) | Voice Agents | Freemium | 10k chars/mo free |
 | 74 | [Retell AI](https://www.retellai.com) | Voice Agents | Freemium | $10 free credits |
-| 75 | [Teleion Labs Multi-Silo Analog Org Brain](https://app.teleionlabs.com/start) | Memory & State | Truly Free / Open Source | Free remote OAuth 2.1 Vector + Graph MCP Org Brain & 0-100 Analog Grader |
+| 75 | [Teleion Org Brain](https://teleionlabs.com/brain) | Memory & State | Pay-per-Use | $49/mo flat, 30-day refund |
 | 76 | [Modal](https://modal.com) | Compute Platforms | Pay-per-Use | $30 free/mo compute |
 | 77 | [Replicate](https://replicate.com) | Compute Platforms | Pay-per-Use | Pay-per-use |
 | 78 | [RunPod](https://www.runpod.io) | Compute Platforms | Pay-per-Use | Pay-per-use (GPU) |
@@ -188,49 +188,47 @@ print(response.choices[0].message)
 
 ## Truly Free / Open Source
 
-| Provider | Category | Endpoint | Free Limits | Install | Features |
-| --- | --- | --- | --- | --- | --- |
-| [LangChain](https://python.langchain.com) | Agent Frameworks | - | Unlimited (OSS) | `pip install langchain` | agents, tool_calling, rag, memory |
-| [LlamaIndex](https://www.llamaindex.ai) | Agent Frameworks | - | Unlimited (OSS) | `pip install llama-index` | agents, rag, tool_calling, streaming |
-| [CrewAI](https://www.crewai.com) | Agent Frameworks | - | Unlimited (OSS) | `pip install crewai` | agents, multi_agent, tool_calling, rag |
-| [Haystack](https://haystack.deepset.ai) | Agent Frameworks | - | Unlimited (OSS) | `pip install haystack-ai` | agents, rag, tool_calling, streaming |
-| [Semantic Kernel](https://learn.microsoft.com/semantic-kernel) | Agent Frameworks | - | Unlimited (OSS) | `pip install semantic-kernel` | agents, tool_calling, memory, streaming |
-| [Phidata](https://docs.phidata.com) | Agent Frameworks | - | Unlimited (OSS) | `pip install phidata` | agents, tool_calling, rag, memory |
-| [Smolagents](https://huggingface.co/docs/smolagents) | Agent Frameworks | - | Unlimited (OSS) | `pip install smolagents` | agents, tool_calling, code_exec |
-| [PydanticAI](https://ai.pydantic.dev) | Agent Frameworks | - | Unlimited (OSS) | `pip install pydantic-ai` | agents, tool_calling, streaming, type_safe |
-| [AutoGen](https://microsoft.github.io/autogen) | Multi-Agent Systems | - | Unlimited (OSS) | `pip install autogen-agentchat` | multi_agent, tool_calling, code_exec, streaming |
-| [MetaGPT](https://docs.deepwisdom.ai) | Multi-Agent Systems | - | Unlimited (OSS) | `pip install metagpt` | multi_agent, code_exec, agents |
-| [CAMEL](https://www.camel-ai.org) | Multi-Agent Systems | - | Unlimited (OSS) | `pip install camel-ai` | multi_agent, tool_calling, rag |
-| [LangGraph](https://langchain-ai.github.io/langgraph) | Orchestration | - | Unlimited (OSS) | `pip install langgraph` | orchestration, agents, streaming, tool_calling |
-| [Prefect](https://www.prefect.io) | Orchestration | - | Unlimited (OSS) | `pip install prefect` | orchestration, scheduling, monitoring |
-| [Temporal](https://temporal.io) | Orchestration | - | Unlimited (OSS) | `pip install temporalio` | orchestration, scheduling, streaming |
-| [Playwright](https://playwright.dev) | Browser Automation | - | Unlimited (OSS) | `pip install playwright` | browser, scraping, testing |
-| [Selenium](https://www.selenium.dev) | Browser Automation | - | Unlimited (OSS) | `pip install selenium` | browser, scraping, testing |
-| [Browser Use](https://browser-use.com) | Browser Automation | - | Unlimited (OSS) | `pip install browser-use` | browser, agents, vision |
-| [Teleion Labs Computer-Use Org Brain Onboarding](https://teleionlabs.com/computer-use) | Browser Automation | `https://app.teleionlabs.com/api/v1/computer-use/screen-ingest` | Free Zero-API Computer-Use onboarding & pre-click 70% confidence co-pilot | - | browser, computer_use, memory, agents |
-| UI-TARS Desktop | Browser Automation | - | Unlimited (Apache-2.0 OSS) | - | computer_use, browser, agents |
-| Cua | Browser Automation | - | Unlimited (MIT OSS) | `pip install cua-agent` | computer_use, agents |
-| OmniParser | Browser Automation | - | Unlimited (CC-BY-4.0) | - | computer_use, vision |
-| Agent S | Browser Automation | - | Unlimited (Apache-2.0 OSS) | `pip install gui-agents` | computer_use, agents |
-| Page Agent | Browser Automation | - | Unlimited (MIT OSS) | - | browser, computer_use, agents |
-| Windows-MCP | Browser Automation | - | Unlimited (MIT OSS) | - | computer_use, agents |
-| [Screenpipe](https://screenpi.pe) | Browser Automation | - | Local source-available desktop screen/audio capture | - | computer_use, memory |
-| [Crawl4AI](https://crawl4ai.com) | Web Scraping | - | Unlimited (OSS) | `pip install crawl4ai` | scraping, markdown |
-| [ChromaDB](https://www.trychroma.com) | Vector Databases | - | Unlimited (OSS) | `pip install chromadb` | vector_store, embedding |
-| [FAISS](https://faiss.ai) | Vector Databases | - | Unlimited (OSS) | `pip install faiss-cpu` | vector_store |
-| [Milvus](https://milvus.io) | Vector Databases | - | Unlimited (OSS) | `pip install pymilvus` | vector_store, embedding, streaming |
-| [Qdrant](https://qdrant.tech) | Vector Databases | - | Unlimited (OSS) | `pip install qdrant-client` | vector_store, embedding |
-| [pgvector](https://github.com/pgvector/pgvector) | Vector Databases | - | Unlimited (OSS, needs Postgres) | `pip install pgvector` | vector_store |
-| [Mem0](https://mem0.ai) | Memory & State | - | Unlimited (OSS) | `pip install mem0ai` | memory, agents |
-| [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) | Memory & State | - | Unlimited (MIT, pure-stdlib OSS) | `org-brain-generator serve-mcp --transport stdio` | memory, agents, tool_calling, rag |
-| [Langfuse](https://langfuse.com) | Observability & Tracing | - | Unlimited (self-hosted) | `pip install langfuse` | observability, tracing, evaluation |
-| [Arize Phoenix](https://phoenix.arize.com) | Observability & Tracing | - | Unlimited (OSS) | `pip install arize-phoenix` | observability, tracing, evaluation |
-| [LiteLLM](https://litellm.ai) | AI Gateways & Routers | - | Unlimited (OSS) | `pip install litellm` | streaming, tool_calling, embedding |
-| [MCP SDK](https://modelcontextprotocol.io) | Model Context Protocol | - | Unlimited (OSS) | `pip install mcp` | tool_calling, agents |
-| [n8n](https://n8n.io) | Workflow Automation | - | Unlimited (self-hosted) | `npx n8n` | orchestration, agents, tool_calling |
-| [Dify](https://dify.ai) | Workflow Automation | - | Unlimited (self-hosted) | - | agents, rag, orchestration, tool_calling |
-| [Flowise](https://flowiseai.com) | Workflow Automation | - | Unlimited (self-hosted) | `npx flowise start` | agents, rag, orchestration |
-| [Teleion Labs Multi-Silo Analog Org Brain](https://app.teleionlabs.com/start) | Memory & State | `https://app.teleionlabs.com/mcp/v1` | Free remote OAuth 2.1 Vector + Graph MCP Org Brain & 0-100 Analog Grader | - | memory, agents, tool_calling, evaluation |
+| Provider | Category | Free Limits | Install | Features |
+| --- | --- | --- | --- | --- |
+| [LangChain](https://python.langchain.com) | Agent Frameworks | Unlimited (OSS) | `pip install langchain` | agents, tool_calling, rag, memory |
+| [LlamaIndex](https://www.llamaindex.ai) | Agent Frameworks | Unlimited (OSS) | `pip install llama-index` | agents, rag, tool_calling, streaming |
+| [CrewAI](https://www.crewai.com) | Agent Frameworks | Unlimited (OSS) | `pip install crewai` | agents, multi_agent, tool_calling, rag |
+| [Haystack](https://haystack.deepset.ai) | Agent Frameworks | Unlimited (OSS) | `pip install haystack-ai` | agents, rag, tool_calling, streaming |
+| [Semantic Kernel](https://learn.microsoft.com/semantic-kernel) | Agent Frameworks | Unlimited (OSS) | `pip install semantic-kernel` | agents, tool_calling, memory, streaming |
+| [Phidata](https://docs.phidata.com) | Agent Frameworks | Unlimited (OSS) | `pip install phidata` | agents, tool_calling, rag, memory |
+| [Smolagents](https://huggingface.co/docs/smolagents) | Agent Frameworks | Unlimited (OSS) | `pip install smolagents` | agents, tool_calling, code_exec |
+| [PydanticAI](https://ai.pydantic.dev) | Agent Frameworks | Unlimited (OSS) | `pip install pydantic-ai` | agents, tool_calling, streaming, type_safe |
+| [AutoGen](https://microsoft.github.io/autogen) | Multi-Agent Systems | Unlimited (OSS) | `pip install autogen-agentchat` | multi_agent, tool_calling, code_exec, streaming |
+| [MetaGPT](https://docs.deepwisdom.ai) | Multi-Agent Systems | Unlimited (OSS) | `pip install metagpt` | multi_agent, code_exec, agents |
+| [CAMEL](https://www.camel-ai.org) | Multi-Agent Systems | Unlimited (OSS) | `pip install camel-ai` | multi_agent, tool_calling, rag |
+| [LangGraph](https://langchain-ai.github.io/langgraph) | Orchestration | Unlimited (OSS) | `pip install langgraph` | orchestration, agents, streaming, tool_calling |
+| [Prefect](https://www.prefect.io) | Orchestration | Unlimited (OSS) | `pip install prefect` | orchestration, scheduling, monitoring |
+| [Temporal](https://temporal.io) | Orchestration | Unlimited (OSS) | `pip install temporalio` | orchestration, scheduling, streaming |
+| [Playwright](https://playwright.dev) | Browser Automation | Unlimited (OSS) | `pip install playwright` | browser, scraping, testing |
+| [Selenium](https://www.selenium.dev) | Browser Automation | Unlimited (OSS) | `pip install selenium` | browser, scraping, testing |
+| [Browser Use](https://browser-use.com) | Browser Automation | Unlimited (OSS) | `pip install browser-use` | browser, agents, vision |
+| UI-TARS Desktop | Browser Automation | Unlimited (Apache-2.0 OSS) | - | computer_use, browser, agents |
+| Cua | Browser Automation | Unlimited (MIT OSS) | `pip install cua-agent` | computer_use, agents |
+| OmniParser | Browser Automation | Unlimited (CC-BY-4.0) | - | computer_use, vision |
+| Agent S | Browser Automation | Unlimited (Apache-2.0 OSS) | `pip install gui-agents` | computer_use, agents |
+| Page Agent | Browser Automation | Unlimited (MIT OSS) | - | browser, computer_use, agents |
+| Windows-MCP | Browser Automation | Unlimited (MIT OSS) | - | computer_use, agents |
+| [Screenpipe](https://screenpi.pe) | Browser Automation | Local source-available desktop screen/audio capture | - | computer_use, memory |
+| [Crawl4AI](https://crawl4ai.com) | Web Scraping | Unlimited (OSS) | `pip install crawl4ai` | scraping, markdown |
+| [ChromaDB](https://www.trychroma.com) | Vector Databases | Unlimited (OSS) | `pip install chromadb` | vector_store, embedding |
+| [FAISS](https://faiss.ai) | Vector Databases | Unlimited (OSS) | `pip install faiss-cpu` | vector_store |
+| [Milvus](https://milvus.io) | Vector Databases | Unlimited (OSS) | `pip install pymilvus` | vector_store, embedding, streaming |
+| [Qdrant](https://qdrant.tech) | Vector Databases | Unlimited (OSS) | `pip install qdrant-client` | vector_store, embedding |
+| [pgvector](https://github.com/pgvector/pgvector) | Vector Databases | Unlimited (OSS, needs Postgres) | `pip install pgvector` | vector_store |
+| [Mem0](https://mem0.ai) | Memory & State | Unlimited (OSS) | `pip install mem0ai` | memory, agents |
+| [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) | Memory & State | Unlimited (MIT, pure-stdlib OSS) | `org-brain-generator serve-mcp --transport stdio` | memory, agents, tool_calling, rag |
+| [Langfuse](https://langfuse.com) | Observability & Tracing | Unlimited (self-hosted) | `pip install langfuse` | observability, tracing, evaluation |
+| [Arize Phoenix](https://phoenix.arize.com) | Observability & Tracing | Unlimited (OSS) | `pip install arize-phoenix` | observability, tracing, evaluation |
+| [LiteLLM](https://litellm.ai) | AI Gateways & Routers | Unlimited (OSS) | `pip install litellm` | streaming, tool_calling, embedding |
+| [MCP SDK](https://modelcontextprotocol.io) | Model Context Protocol | Unlimited (OSS) | `pip install mcp` | tool_calling, agents |
+| [n8n](https://n8n.io) | Workflow Automation | Unlimited (self-hosted) | `npx n8n` | orchestration, agents, tool_calling |
+| [Dify](https://dify.ai) | Workflow Automation | Unlimited (self-hosted) | - | agents, rag, orchestration, tool_calling |
+| [Flowise](https://flowiseai.com) | Workflow Automation | Unlimited (self-hosted) | `npx flowise start` | agents, rag, orchestration |
 
 ## Generous Free Tier
 
@@ -285,6 +283,8 @@ print(response.choices[0].message)
 
 | Provider | Category | Endpoint | Free Limits | Install | Features |
 | --- | --- | --- | --- | --- | --- |
+| [Teleion Org Brain, computer use](https://teleionlabs.com/computer-use) | Browser Automation | - | Part of a Teleion Org Brain, $49/mo flat | - | browser, computer_use, memory, agents |
+| [Teleion Org Brain](https://teleionlabs.com/brain) | Memory & State | `https://app.teleionlabs.com/mcp/v1` | $49/mo flat, 30-day refund | - | memory, agents, tool_calling, evaluation |
 | [Modal](https://modal.com) | Compute Platforms | `https://api.modal.com` | $30 free/mo compute | `pip install modal` | code_exec, compute |
 | [Replicate](https://replicate.com) | Compute Platforms | `https://api.replicate.com/v1` | Pay-per-use | `pip install replicate` | compute, streaming |
 | [RunPod](https://www.runpod.io) | Compute Platforms | `https://api.runpod.ai/v2` | Pay-per-use (GPU) | `pip install runpod` | compute |
@@ -426,12 +426,12 @@ For cloud APIs, sign up at each provider and add keys to `.env`.
 |---------|-------------|
 | [🎨 AI Image Generation API Directory](https://github.com/TaylorAmarelTech/ai-image-generation-api-endpoints-directory) | 40+ image generation API endpoints with free tiers |
 
-## Related Open-Core & Hosted Ecosystem
+## Related tools and the Teleion Org Brain
 
-- [org-brain-generator (v0.11.0)](https://github.com/Amarel-Taylor-Scott/org-brain-generator) - MIT pure-stdlib composable Analog `0-100` Epistemic Org Brain generator with `46` CLI subcommands, `16` JSON-RPC 2.0 STDIO + HTTP `/mcp/v1` MCP tools, `70%` default usable confidence floor, Pre-Action `70%` Analog Co-Pilot Gate, Zero-API Computer-Use screen harvesting & Set-of-Mark journey engine, bidirectional Obsidian/Markdown vault sync, and [SKILL.md](https://github.com/Amarel-Taylor-Scott/org-brain-generator/blob/ab2f552e7418e7951898ddfc533d52ee2dcc9599/SKILL.md).
-- [Teleion Labs Computer-Use Onboarding & Pre-Click 70% Co-Pilot](https://teleionlabs.com/computer-use) - Free Zero-API legacy app, DOM, and file harvester with read-only fenced leases, `OS-14` local PII scrubbing, fail-closed `human_handoff_required` gates, RFC 8785 JCS pre-click receipts, and the `computer-use-org-brain-onboarding` agent skill workflow.
-- [Playground #18: Zero-API Screen-to-Org-Brain Refinery & Pre-Click 70% Co-Pilot](https://amarel-taylor-scott.github.io/playgrounds/screen-to-org-brain-refinery/) and [Playground #17: Computer-Use Set-of-Mark & JCS Journey Replay Studio](https://amarel-taylor-scott.github.io/playgrounds/computer-use-journey-studio/) - Browser-native, zero-upload Computer-Use verification studios inside [21 Zero-Signup Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/).
-- [Teleion Labs Free Org Brain & 0-100 Analog Grader](https://teleionlabs.com/grader) - Free hosted Vector + Graph MCP Org Brain ([app.teleionlabs.com/start](https://app.teleionlabs.com/start)) and continuous `0-100` analog confidence & contention grader.
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) - Builds an Org Brain workspace on your own machine. Open source, MIT License.
+- [Teleion Org Brain](https://teleionlabs.com/brain) - A combined graph and vector database that supercharges your bots and agents. $49 a month, customer support, 30-day refund, no questions asked.
+- [Contradiction check](https://teleionlabs.com/grader) - Reads a text and shows where it says two different things.
+- [Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/) - Small tools that run in your browser and upload nothing.
 - [Teleion Game Studios & Fox Warp Party 3D Showcase](https://teleion-fox-mega-arcade.ta-amps.workers.dev/) - `175` playable browser 3D, WebGL2, and arcade titles across `10` studios.
 
 ## License
@@ -440,6 +440,6 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ---
 
-**92 providers** across **18 categories** - Last generated: 2026-12-21 10:52 UTC
+**92 providers** across **18 categories** - Last generated: 2026-12-23 03:37 UTC
 
 Built with ❤️ by [Amarel Taylor Scott](https://github.com/Amarel-Taylor-Scott)

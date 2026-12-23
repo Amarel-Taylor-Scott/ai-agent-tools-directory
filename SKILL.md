@@ -12,15 +12,14 @@ Explore, filter, scan, check local package dependencies, export (JSON/CSV/YAML/H
 - Declare all catalog entries as typed `Provider` objects in `providers.py` using valid `Tier` and `Category` enums.
 - Never hardcode or commit API keys; read runtime credentials strictly from environment variables via `env_key` and `.env`.
 - Regenerate `README.md` via `python3 main.py report` whenever `providers.py` or `report_generator.py` changes.
-- Use continuous `0-100` Analog Confidence, Signal Strength, and Contention terminology (`70%` default usable confidence floor) when describing epistemic memory, Computer-Use onboarding (`computer-use-org-brain-onboarding`), and Org Brain platforms.
+- Describe our own entries by what a person gets from them, in plain words. Write "Org Brain" with capitals.
 
-## Related Computer-Use & Org Brain Ecosystem
+## Related tools and the Teleion Org Brain
 
-- `org-brain-generator` (`v0.11.0`): https://github.com/Amarel-Taylor-Scott/org-brain-generator (`46` CLI subcommands, `16` MCP tools, [SKILL.md](https://github.com/Amarel-Taylor-Scott/org-brain-generator/blob/ab2f552e7418e7951898ddfc533d52ee2dcc9599/SKILL.md))
-- Teleion Labs Zero-API Computer-Use Onboarding & Pre-Click 70% Co-Pilot (`computer-use-org-brain-onboarding` workflow): https://teleionlabs.com/computer-use
-- Playground #18 (Zero-API Screen-to-Org-Brain Refinery & Pre-Click 70% Co-Pilot): https://amarel-taylor-scott.github.io/playgrounds/screen-to-org-brain-refinery/
-- Playground #17 (Computer-Use Set-of-Mark & JCS Journey Replay Studio): https://amarel-taylor-scott.github.io/playgrounds/computer-use-journey-studio/
-- Free Teleion Labs Vector + Graph MCP Org Brain & 0-100 Analog Grader: https://app.teleionlabs.com/start | https://teleionlabs.com/grader
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): Builds an Org Brain workspace on your own machine. Open source, MIT License.
+- [Teleion Org Brain](https://teleionlabs.com/brain): A combined graph and vector database that supercharges your bots and agents. $49 a month, customer support, 30-day refund, no questions asked.
+- [Contradiction check](https://teleionlabs.com/grader): Reads a text and shows where it says two different things.
+- [Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/): Small tools that run in your browser and upload nothing.
 
 ## CLI Workflow
 
