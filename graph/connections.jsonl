@@ -1,0 +1,15 @@
+{"from": "github:Amarel-Taylor-Scott/ai-agent-tools-directory", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-tools-directory", "to": "github:oobabooga/text-generation-webui", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-tools-directory", "to": "github:pgvector/pgvector", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-tools-directory", "to": "github:tayloramareltech/ai-image-generation-api-endpoints-directory", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-tools-directory/README.md#related-tools-and-the-teleion-org-brain", "to": "github:Amarel-Taylor-Scott/ai-agent-tools-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-tools-directory/README.md#setup", "to": "github:Amarel-Taylor-Scott/ai-agent-tools-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-tools-directory/README.md#why-this-exists", "to": "github:Amarel-Taylor-Scott/ai-agent-tools-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-tools-directory/SKILL.md", "to": "github:Amarel-Taylor-Scott/ai-agent-tools-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-tools-directory/config.py", "to": "github:Amarel-Taylor-Scott/ai-agent-tools-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-tools-directory/config.yaml", "to": "github:Amarel-Taylor-Scott/ai-agent-tools-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-tools-directory/main.py", "to": "github:Amarel-Taylor-Scott/ai-agent-tools-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-tools-directory/providers.py", "to": "github:Amarel-Taylor-Scott/ai-agent-tools-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-tools-directory/report_generator.py", "to": "github:Amarel-Taylor-Scott/ai-agent-tools-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-tools-directory/scanner.py", "to": "github:Amarel-Taylor-Scott/ai-agent-tools-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-agent-tools-directory/tests", "to": "github:Amarel-Taylor-Scott/ai-agent-tools-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
