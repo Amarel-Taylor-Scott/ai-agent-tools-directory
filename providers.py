@@ -565,6 +565,18 @@ PROVIDERS: list[Provider] = [
 
     # MCP
     Provider(
+        name="MartLLM", tier=Tier.payg, category=Category.mcp,
+        endpoint="https://api.martllm.com/mcp",
+        env_key="MARTLLM_API_KEY", auth_style="bearer",
+        free_limits="Prepaid only, no free tier; keyless read-only endpoint at /mcp/public",
+        features=["tool_calling", "media_generation", "cost_quote"],
+        languages=["python", "typescript"],
+        supports_mcp=True, openai_compatible=True,
+        github_url="https://github.com/AL-Global-Org/martllm",
+        signup_url="https://martllm.com",
+        notes="Prices a call before making it: list_models gives live prices, quote gives the hard maximum cost of one request, then run inside it. OAuth 2.1 also accepted.",
+    ),
+    Provider(
         name="MCP SDK",
         tier=Tier.free, category=Category.mcp,
         endpoint="", env_key="", auth_style="none",
