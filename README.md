@@ -284,8 +284,8 @@ print(response.choices[0].message)
 
 | Provider | Category | Endpoint | Free Limits | Install | Features |
 | --- | --- | --- | --- | --- | --- |
-| [MartLLM](https://martllm.com) | Model Context Protocol | `https://api.martllm.com/mcp` | Prepaid only, no free tier; keyless read-only endpoint at /mcp/public | - | tool_calling, media_generation, cost_quote |
 | [Teleion Org Brain, computer use](https://teleionlabs.com/computer-use) | Browser Automation | - | Part of a Teleion Org Brain, $49/mo flat | - | browser, computer_use, memory, agents |
+| [MartLLM](https://martllm.com) | Model Context Protocol | `https://api.martllm.com/mcp` | Prepaid only, no free tier; keyless read-only endpoint at /mcp/public | - | tool_calling, media_generation, cost_quote |
 | [Teleion Org Brain](https://teleionlabs.com/brain) | Memory & State | `https://app.teleionlabs.com/mcp/v1` | $49/mo flat, 30-day refund | - | memory, agents, tool_calling, evaluation |
 | [Modal](https://modal.com) | Compute Platforms | `https://api.modal.com` | $30 free/mo compute | `pip install modal` | code_exec, compute |
 | [Replicate](https://replicate.com) | Compute Platforms | `https://api.replicate.com/v1` | Pay-per-use | `pip install replicate` | compute, streaming |
@@ -442,6 +442,6 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ---
 
-**93 providers** across **18 categories** - Last generated: 2026-12-23 03:37 UTC
+**93 providers** across **18 categories** - Last generated: 2026-12-31 20:10 UTC
 
 Built with ❤️ by [Amarel Taylor Scott](https://github.com/Amarel-Taylor-Scott)
