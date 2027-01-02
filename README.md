@@ -1,7 +1,7 @@
 # 🤖 AI Agent Tools & Frameworks - API Directory
 
 ![Version](https://img.shields.io/badge/version-0.1.0-blue)
-![Providers](https://img.shields.io/badge/providers-93-green)
+![Providers](https://img.shields.io/badge/providers-94-green)
 ![Free](https://img.shields.io/badge/free_tools-54-brightgreen)
 ![Categories](https://img.shields.io/badge/categories-18-purple)
 
@@ -177,15 +177,16 @@ print(response.choices[0].message)
 | 82 | [LiveKit](https://livekit.io) | Voice Agents | Pay-per-Use | Pay-per-use |
 | 83 | [Scale AI](https://scale.com) | Agent-as-a-Service | Pay-per-Use | Pay-per-use |
 | 84 | [OpenRouter](https://openrouter.ai) | AI Gateways & Routers | Routers / Aggregators | Free models available |
-| 85 | [Portkey](https://portkey.ai) | AI Gateways & Routers | Routers / Aggregators | 10k requests/mo free |
-| 86 | [Ollama](https://ollama.com) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
-| 87 | [vLLM](https://docs.vllm.ai) | LLM Providers | Local / Self-Hosted | Unlimited (local, needs GPU) |
-| 88 | [LocalAI](https://localai.io) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
-| 89 | [LM Studio](https://lmstudio.ai) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
-| 90 | [Jan](https://jan.ai) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
-| 91 | [GPT4All](https://gpt4all.io) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
-| 92 | [SearXNG](https://docs.searxng.org) | Search APIs | Local / Self-Hosted | Unlimited (self-hosted) |
-| 93 | [text-generation-webui](https://github.com/oobabooga/text-generation-webui) | LLM Providers | Local / Self-Hosted | Unlimited (local, needs GPU) |
+| 85 | [Infron](https://infron.ai) | AI Gateways & Routers | Routers / Aggregators | Usage-based, model and provider rates vary |
+| 86 | [Portkey](https://portkey.ai) | AI Gateways & Routers | Routers / Aggregators | 10k requests/mo free |
+| 87 | [Ollama](https://ollama.com) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
+| 88 | [vLLM](https://docs.vllm.ai) | LLM Providers | Local / Self-Hosted | Unlimited (local, needs GPU) |
+| 89 | [LocalAI](https://localai.io) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
+| 90 | [LM Studio](https://lmstudio.ai) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
+| 91 | [Jan](https://jan.ai) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
+| 92 | [GPT4All](https://gpt4all.io) | LLM Providers | Local / Self-Hosted | Unlimited (local) |
+| 93 | [SearXNG](https://docs.searxng.org) | Search APIs | Local / Self-Hosted | Unlimited (self-hosted) |
+| 94 | [text-generation-webui](https://github.com/oobabooga/text-generation-webui) | LLM Providers | Local / Self-Hosted | Unlimited (local, needs GPU) |
 
 ## Truly Free / Open Source
 
@@ -300,6 +301,7 @@ print(response.choices[0].message)
 | Provider | Category | Endpoint | Free Limits | Install | Features |
 | --- | --- | --- | --- | --- | --- |
 | [OpenRouter](https://openrouter.ai) | AI Gateways & Routers | `https://openrouter.ai/api/v1` | Free models available | - | tool_calling, streaming |
+| [Infron](https://infron.ai) | AI Gateways & Routers | `https://llm.onerouter.pro/v1` | Usage-based, model and provider rates vary | - | tool_calling, streaming, provider_routing |
 | [Portkey](https://portkey.ai) | AI Gateways & Routers | `https://api.portkey.ai/v1` | 10k requests/mo free | `pip install portkey-ai` | tool_calling, streaming, observability |
 
 ## Local / Self-Hosted
@@ -331,7 +333,7 @@ print(response.choices[0].message)
 | Memory & State | 4 | Mem0, org-brain-generator, Zep Cloud +1 more |
 | Vector Databases | 7 | ChromaDB, FAISS, Milvus +4 more |
 | Observability & Tracing | 4 | Langfuse, Arize Phoenix, LangSmith +1 more |
-| AI Gateways & Routers | 3 | LiteLLM, OpenRouter, Portkey |
+| AI Gateways & Routers | 4 | LiteLLM, OpenRouter, Infron +1 more |
 | Workflow Automation | 6 | n8n, Dify, Flowise +3 more |
 | Voice Agents | 4 | ElevenLabs, Retell AI, Vapi +1 more |
 | LLM Providers | 17 | OpenAI, Anthropic, Google Gemini +14 more |
@@ -442,6 +444,6 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ---
 
-**93 providers** across **18 categories** - Last generated: 2026-12-31 20:10 UTC
+**94 providers** across **18 categories** - Last generated: 2027-01-02 00:06 UTC
 
 Built with ❤️ by [Amarel Taylor Scott](https://github.com/Amarel-Taylor-Scott)
