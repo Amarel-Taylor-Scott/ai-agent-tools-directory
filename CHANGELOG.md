@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Added
+- Register Infron as an OpenAI-compatible router. Scanning it with `INFRON_API_KEY` sends a billable chat request using a vendor-qualified model ID.
+
 ## [0.1.0] — 2025-03-08
 
 ### Added
